@@ -1,0 +1,14 @@
+FACTOR PHONE — FASE 08: PAGOS, FACTURACIÓN Y DOCUMENTOS LEGALES
+Esfuerzo sugerido: High. Usar un modelo de código competente disponible; no cambiar de modelo si no aporta valor.
+
+Lee AGENTS.md, docs/PLAN.md y docs/PROGRESS.md. Consulta docs/SPECIFICATION.txt y la documentación relevante. Comprueba que la fase anterior esté aprobada (para 00 no aplica; 13 requiere un cambio delimitado). Si hay bloqueos, documenta y detén únicamente lo afectado. Ejecuta exclusivamente esta fase.
+
+TAREAS
+Implementar adaptadores sandbox e idempotencia, verificación webhooks y montos, transferencias/manual solo cuando configuradas, procedimiento fiscal autorizado pendiente de titular. Páginas legales versionadas, aceptación contractual, consentimiento separado, privacidad, devoluciones y garantía. Consultar SEO_LEGAL_SEGURIDAD.md y secciones 25–29; mantener textos como borrador hasta aprobación.
+
+CRITERIOS DE ACEPTACIÓN
+Pruebas de pago fallido/duplicado/alterado, conciliación y estados, aceptación por versión, consentimiento, reembolso de prueba y bloqueo de métodos sin configurar. Ninguna transacción ni factura fiscal real.
+
+CIERRE OBLIGATORIO
+Aplica docs/PROTOCOLO_GUIADO.md: registra estado y evidencias reales, actualiza docs/ULTIMO_INFORME.md y emite el informe de cierre en el chat con próxima fase, modelo/esfuerzo recomendado, acción del usuario y comando exacto de aprobación/continuación. Si una prueba obligatoria falta, no declares fase comprobada.
+Registra cambios, archivos, comandos y resultados reales, limitaciones y pasos para que yo pueda comprobarlo. Actualiza PROGRESS.md, CHANGELOG.md y TESTING.md; actualiza ARCHITECTURE.md si cambió una decisión. No hagas commit/push, despliegue, compra de servicios o transacciones reales sin autorización. Detente al terminar y solicita mi aprobación de esta fase. No ejecutes fases posteriores.

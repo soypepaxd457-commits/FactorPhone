@@ -1,0 +1,14 @@
+FACTOR PHONE — FASE 05: COMPARADOR Y FAVORITOS
+Esfuerzo sugerido: High. Usar un modelo de código competente disponible; no cambiar de modelo si no aporta valor.
+
+Lee AGENTS.md, docs/PLAN.md y docs/PROGRESS.md. Consulta docs/SPECIFICATION.txt y la documentación relevante. Comprueba que la fase anterior esté aprobada (para 00 no aplica; 13 requiere un cambio delimitado). Si hay bloqueos, documenta y detén únicamente lo afectado. Ejecuta exclusivamente esta fase.
+
+TAREAS
+Comparar hasta tres variantes distintas; bandeja, eliminación, ocultar iguales, ficha de hardware completa, precios y CTA, desconocidos no puntuados. Favoritos locales sin cuenta; página independiente y sincronización solo si cuenta implementada, con aislamiento por usuario.
+
+CRITERIOS DE ACEPTACIÓN
+Pruebas con 1/2/3/4 selecciones, duplicados, persistencia, datos faltantes, teclado/móvil y compra/consulta de variante.
+
+CIERRE OBLIGATORIO
+Aplica docs/PROTOCOLO_GUIADO.md: registra estado y evidencias reales, actualiza docs/ULTIMO_INFORME.md y emite el informe de cierre en el chat con próxima fase, modelo/esfuerzo recomendado, acción del usuario y comando exacto de aprobación/continuación. Si una prueba obligatoria falta, no declares fase comprobada.
+Registra cambios, archivos, comandos y resultados reales, limitaciones y pasos para que yo pueda comprobarlo. Actualiza PROGRESS.md, CHANGELOG.md y TESTING.md; actualiza ARCHITECTURE.md si cambió una decisión. No hagas commit/push, despliegue, compra de servicios o transacciones reales sin autorización. Detente al terminar y solicita mi aprobación de esta fase. No ejecutes fases posteriores.

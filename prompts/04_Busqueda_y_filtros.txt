@@ -1,0 +1,16 @@
+FACTOR PHONE — FASE 04: BUSCADOR, GAMAS, MARCAS Y PRESUPUESTO
+Esfuerzo sugerido: Medium. Usar un modelo de código competente disponible; no cambiar de modelo si no aporta valor.
+
+Lee AGENTS.md, docs/PLAN.md y docs/PROGRESS.md. Consulta docs/SPECIFICATION.txt y la documentación relevante. Comprueba que la fase anterior esté aprobada (para 00 no aplica; 13 requiere un cambio delimitado). Si hay bloqueos, documenta y detén únicamente lo afectado. Ejecuta exclusivamente esta fase.
+
+TAREAS
+Implementar búsqueda normalizada, filtros combinables, precio libre min/max DOP, marcas múltiples, gama, condición, stock, orden, recuento, paginación, limpiar y estado vacío con alternativas claramente etiquetadas. Conservar parámetros de URL y estado al volver.
+Añadir sugerencias accesibles de marcas y modelos desde la primera letra, priorizando coincidencias por prefijo (por ejemplo, «S» sugiere Samsung) y luego coincidencias relevantes. La persona puede seguir escribiendo, elegir una sugerencia y enviarla por teclado o ratón. Las tarjetas de resultados siguen el formato breve acordado en Fase 03. Preparar el modo Ofertas y mostrar solo promociones vigentes con precio anterior verificable, según los datos aprobados disponibles.
+
+CRITERIOS DE ACEPTACIÓN
+Pruebas de intersección, límites inclusive, presupuesto invertido, acentos, cero resultados, paginación y separación demo/publicado.
+Probar sugerencia por primera letra, modelo parcial, selección por teclado, y exclusión de ofertas sin vigencia o sin precio anterior comprobable.
+
+CIERRE OBLIGATORIO
+Aplica docs/PROTOCOLO_GUIADO.md: registra estado y evidencias reales, actualiza docs/ULTIMO_INFORME.md y emite el informe de cierre en el chat con próxima fase, modelo/esfuerzo recomendado, acción del usuario y comando exacto de aprobación/continuación. Si una prueba obligatoria falta, no declares fase comprobada.
+Registra cambios, archivos, comandos y resultados reales, limitaciones y pasos para que yo pueda comprobarlo. Actualiza PROGRESS.md, CHANGELOG.md y TESTING.md; actualiza ARCHITECTURE.md si cambió una decisión. No hagas commit/push, despliegue, compra de servicios o transacciones reales sin autorización. Detente al terminar y solicita mi aprobación de esta fase. No ejecutes fases posteriores.

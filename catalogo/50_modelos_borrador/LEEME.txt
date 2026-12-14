@@ -1,0 +1,20 @@
+FACTOR PHONE — Catálogo de preparación (50 modelos)
+Fecha de consulta: 10 de diciembre de 2026.
+
+ESTRUCTURA: cinco gamas, diez modelos por gama. Cada subcarpeta tiene descripción, datos técnicos de referencia, precios y un archivo de fotografía pendiente. Incluye CSV y JSON para Codex.
+
+LIMITACIÓN: 0 fotografías descargadas. El acceso web permite consultar páginas pero fallaron la descarga y la conexión directa desde el entorno de archivos. Cinco fichas tienen URL candidata a imagen; las demás tienen búsqueda por modelo. No se presume licencia comercial de ninguna fotografía.
+
+PRECIOS: tres medias provisionales de dos anuncios con igual capacidad declarada; falta comprobar condición, versión, impuestos y modalidad para confirmar comparabilidad. Los demás son referencias de anuncios, no medias nacionales. No se mezclan deliberadamente como promedio los precios de equipos con distinta capacidad o modalidad no confirmada. Algunos catálogos agregan varias capacidades bajo un precio inicial: no asignar ese precio a un SKU particular sin confirmarlo. Las fuentes están en cada ficha.
+
+ESPECIFICACIONES: valores orientativos de variante, no verificados individualmente salvo cuando se indica una fuente técnica consultada. Verificar en la ficha del fabricante; RAM física, versión regional y almacenamiento pueden variar. No publicar datos pendientes o sin validar.
+
+GAMAS: clasificación editorial por segmento del producto, no por precio de reventa. Entrada, media, media-alta, alta y prémium; esta división de cinco categorías sirve para la organización solicitada, no impone el menú definitivo de la tienda.
+
+IMPORTACIÓN EN CODEX: usar catalogo_borrador.json como semilla de un ambiente de pruebas. Mantener todos los productos como borrador, publicar=false, sin stock confirmado y sin precio de venta autorizado. No usar precios como oferta real ni activar compra hasta aprobación del dueño. Añadir fotos propias o licenciadas, validar datos técnicos y comerciales. No generar imágenes falsas que aparenten ser fotografías reales.
+
+FUENTES DE PRECIOS CONSULTADAS:
+https://preciord.com/precios/celulares/
+https://abreucell.com.do/catalogo
+https://www.tefiord.com/celulares
+https://celularesrd.com.do/producto/redmi-15c-4gb-128gb-128-nuevo-liberado-2347

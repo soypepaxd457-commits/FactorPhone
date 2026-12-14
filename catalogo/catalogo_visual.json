@@ -1,0 +1,890 @@
+[
+  {
+    "id": "01-01",
+    "gama": "Gama entrada",
+    "marca": "Xiaomi",
+    "modelo": "Redmi A5",
+    "ram_fisica_referencia": "3",
+    "almacenamiento_gb": "64",
+    "procesador_referencia": "Unisoc T7250",
+    "descripcion": "Una opción económica para mensajes, llamadas y redes sociales.",
+    "url_foto_candidata": "https://mi-store.uz/wp-content/uploads/2025/04/0b3da133966e92a6894af9536bf13b39_600x600_85.png",
+    "antutu": {
+      "score": 308681,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/xiaomi-redmi-a5/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "01-02",
+    "gama": "Gama entrada",
+    "marca": "Xiaomi",
+    "modelo": "Redmi 15C",
+    "ram_fisica_referencia": "4",
+    "almacenamiento_gb": "128",
+    "procesador_referencia": "MediaTek Helio G81 Ultra",
+    "descripcion": "Un teléfono práctico para las tareas de todos los días y disfrutar de contenido.",
+    "url_foto_candidata": "https://www.puntomacrd.com/web/image/product.template/64347/image_1920",
+    "antutu": {
+      "score": 262000,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/xiaomi-redmi-15c-global/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "01-03",
+    "gama": "Gama entrada",
+    "marca": "Samsung",
+    "modelo": "Galaxy A07",
+    "ram_fisica_referencia": "4",
+    "almacenamiento_gb": "128",
+    "procesador_referencia": "MediaTek Helio G99",
+    "descripcion": "Un equipo sencillo para mantenerte conectado y utilizar aplicaciones habituales.",
+    "url_foto_candidata": "https://www.samsung-online.com.ua/uploads/shop/products/large/bd908fc008fbc8c6f5ac86ef5fc42b52.jpg",
+    "antutu": {
+      "score": 613982,
+      "version": "v12",
+      "sourceUrl": "https://www.kimovil.com/es/samsung-galaxy-a07/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "01-05",
+    "gama": "Gama entrada",
+    "marca": "TCL",
+    "modelo": "505",
+    "ram_fisica_referencia": "4",
+    "almacenamiento_gb": "128",
+    "procesador_referencia": "MediaTek Helio G36",
+    "descripcion": "Una alternativa accesible para comunicación y entretenimiento ligero.",
+    "url_foto_candidata": "https://bbpcdn.pstatic.gr/bpimg5/amUAZ/1SYzV1_SX931Y931/1728492731/tcl-505-4gb-128gb.jpg",
+    "antutu": {
+      "score": 125000,
+      "version": "v9",
+      "sourceUrl": "https://www.kimovil.com/es/tcl-505/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "01-06",
+    "gama": "Gama entrada",
+    "marca": "Honor",
+    "modelo": "X5c",
+    "ram_fisica_referencia": "4",
+    "almacenamiento_gb": "128",
+    "procesador_referencia": "MediaTek Helio G81",
+    "descripcion": "Pensado para quienes buscan un teléfono económico y fácil de utilizar.",
+    "url_foto_candidata": "https://f.fcdn.app/imgs/647512/zonalaptop.com.uy/zlapuy/63b1/original/catalogo/06936520877843_06936520877843_2/2000-2000/celular-honor-x5c-4g-128gb-4gb-dualsim-negro-celular-honor-x5c-4g-128gb-4gb-dualsim-negro.jpg",
+    "antutu": null,
+    "nota_antutu": "Kimovil muestra X5c Plus, no X5c exacto.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "01-07",
+    "gama": "Gama entrada",
+    "marca": "Honor",
+    "modelo": "X6c",
+    "ram_fisica_referencia": "6",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "MediaTek Helio G81 Ultra",
+    "descripcion": "Un dispositivo práctico con espacio para fotos, archivos y aplicaciones.",
+    "url_foto_candidata": "https://dwecxxryy5p59.cloudfront.net/catalogs/9/6/5/1/9651f1bdb7c4254d4c6d38970dabc36ba8f1716a_d27f16f187ddebc68b5305b7bc5fc7fb8e7fbc994bd74a7e36c19f4a26016420.jpeg",
+    "antutu": {
+      "score": 287544,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/honor-x6c-global-6gb-256/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "01-08",
+    "gama": "Gama entrada",
+    "marca": "ZTE",
+    "modelo": "Blade A55",
+    "ram_fisica_referencia": "4",
+    "almacenamiento_gb": "128",
+    "procesador_referencia": "Unisoc SC9863A1",
+    "descripcion": "Una opción básica para estar comunicado y disfrutar de aplicaciones ligeras.",
+    "url_foto_candidata": "https://www.elexstore.ca/cdn/shop/files/zte-blade-a55-4gb-128gb-dual-sim-negro.jpg?v=1738342868",
+    "antutu": {
+      "score": 154110,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/zte-blade-a55/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "01-09",
+    "gama": "Gama entrada",
+    "marca": "Tecno",
+    "modelo": "Spark Go 1",
+    "ram_fisica_referencia": "4",
+    "almacenamiento_gb": "128",
+    "procesador_referencia": "Unisoc T615",
+    "descripcion": "Un teléfono asequible para redes sociales, mensajes y videos.",
+    "url_foto_candidata": "https://pointiraq.com/cdn/shop/files/Tecno-spark-go-1-startrail-black-64gb-4gb-ram-Front-Back-View.webp?v=1744109233",
+    "antutu": {
+      "score": 308681,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/tecno-spark-go-1/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "01-10",
+    "gama": "Gama entrada",
+    "marca": "Infinix",
+    "modelo": "Smart 9",
+    "ram_fisica_referencia": "4",
+    "almacenamiento_gb": "128",
+    "procesador_referencia": "MediaTek Helio G81",
+    "descripcion": "Una alternativa de bajo costo para el uso cotidiano.",
+    "url_foto_candidata": "https://dwecxxryy5p59.cloudfront.net/catalogs/9/6/b/a/96baa58bb9216f89c1a92167afa465673d23f69e_631ea0c489a7fc5e7bbd7fb437cf1ce251295b5b19b0be6c2ee87cab2c2b32cd.jpeg",
+    "antutu": {
+      "score": 262000,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/infinix-smart-9/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "02-01",
+    "gama": "Gama media",
+    "marca": "Xiaomi",
+    "modelo": "Redmi Note 14 4G",
+    "ram_fisica_referencia": "8",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "MediaTek Helio G99 Ultra",
+    "descripcion": "Un teléfono equilibrado para redes sociales, fotos y entretenimiento.",
+    "url_foto_candidata": "https://i.ebayimg.com/images/g/cTIAAeSw-Nponuzl/s-l1600.jpg",
+    "antutu": {
+      "score": 666885,
+      "version": "v12",
+      "sourceUrl": "https://www.kimovil.com/es/xiaomi-redmi-note-14-4g-8gb-256gb/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "02-02",
+    "gama": "Gama media",
+    "marca": "Xiaomi",
+    "modelo": "Redmi Note 15",
+    "ram_fisica_referencia": "",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "Pendiente de confirmar versión 4G/5G",
+    "descripcion": "Una opción para quienes desean dar un paso adelante en su experiencia móvil.",
+    "url_foto_candidata": "https://www.avxperten.dk/images/product/304098/800x800/d4d28632-eb3b-4b1d-9fd1-010372595cc1.jpg",
+    "antutu": null,
+    "nota_antutu": "Variante 4G/5G sin confirmar; no se asigna puntuación.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "02-03",
+    "gama": "Gama media",
+    "marca": "Samsung",
+    "modelo": "Galaxy A26 5G",
+    "ram_fisica_referencia": "6",
+    "almacenamiento_gb": "128",
+    "procesador_referencia": "Exynos 1380",
+    "descripcion": "Un equipo equilibrado para estudiar, trabajar y utilizar aplicaciones a diario.",
+    "url_foto_candidata": "https://mobileplanet.ua/uploads/product/2025-3-14/samsung-galaxy-a26-5g-6-128gb-black-sm-a266bzkb-338686.webp",
+    "antutu": {
+      "score": 853823,
+      "version": "v12",
+      "sourceUrl": "https://www.kimovil.com/es/samsung-galaxy-a26-5g-int/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "02-04",
+    "gama": "Gama media",
+    "marca": "Samsung",
+    "modelo": "Galaxy A16",
+    "ram_fisica_referencia": "4",
+    "almacenamiento_gb": "128",
+    "procesador_referencia": "Pendiente de confirmar versión 4G/5G",
+    "descripcion": "Un dispositivo versátil para navegar, conversar y disfrutar de contenido.",
+    "url_foto_candidata": "https://welectronics.com/images/stories/virtuemart/product/SamsungGalaxyA16blue16.jpg",
+    "antutu": null,
+    "nota_antutu": "Variante 4G/5G sin confirmar; no se asigna puntuación.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "02-06",
+    "gama": "Gama media",
+    "marca": "Honor",
+    "modelo": "X7c 4G",
+    "ram_fisica_referencia": "8",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "Snapdragon 685",
+    "descripcion": "Una alternativa pensada para acompañarte durante las actividades del día.",
+    "url_foto_candidata": "https://media.falabella.com/falabellaCO/73217351_1/public",
+    "antutu": {
+      "score": 321000,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/honor-x7c/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "02-07",
+    "gama": "Gama media",
+    "marca": "Xiaomi",
+    "modelo": "Redmi 15 4G",
+    "ram_fisica_referencia": "8",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "Snapdragon 685",
+    "descripcion": "Un móvil para disfrutar de contenido y utilizar numerosas aplicaciones.",
+    "url_foto_candidata": "https://files.tecnoblog.net/wp-content/uploads/2025/08/redmi-15-4g-sandy-purple-violeta-700x700.png",
+    "antutu": {
+      "score": 338000,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/xiaomi-redmi-15-4g-8gb-256gb/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "02-08",
+    "gama": "Gama media",
+    "marca": "POCO",
+    "modelo": "X5 5G",
+    "ram_fisica_referencia": "6",
+    "almacenamiento_gb": "128",
+    "procesador_referencia": "Snapdragon 695",
+    "descripcion": "Una opción con 5G para quienes buscan fluidez en el uso cotidiano.",
+    "url_foto_candidata": "https://i05.appmifile.com/913_item_uk/06/09/2023/931ffe6efdaf3d2fd7d52cbbbba4621e.png",
+    "antutu": {
+      "score": 422900,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/poco-x5-5g-global-6gb-256gb/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "02-10",
+    "gama": "Gama media",
+    "marca": "ZTE nubia",
+    "modelo": "Neo 3 5G",
+    "ram_fisica_referencia": "8",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "Unisoc T8300",
+    "descripcion": "Un modelo orientado al entretenimiento y a los videojuegos móviles.",
+    "url_foto_candidata": "https://images.fravega.com/f1000/225cd6780e1842cdddd93827a0796424.jpg",
+    "antutu": {
+      "score": 479500,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/donde-comprar-nubia-neo-3"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "03-01",
+    "gama": "Gama media alta",
+    "marca": "Samsung",
+    "modelo": "Galaxy A56 5G",
+    "ram_fisica_referencia": "8",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "Exynos 1580",
+    "descripcion": "Un equipo para quienes quieren mayor fluidez y una experiencia multimedia completa.",
+    "url_foto_candidata": "https://mobileplanet.ua/uploads/product/2025-3-14/samsung-galaxy-a56-5g-8-256gb-awesome-graphite-sm-3387041.webp",
+    "antutu": {
+      "score": 1429611,
+      "version": "v12",
+      "sourceUrl": "https://www.kimovil.com/es/samsung-galaxy-a56-256gb/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "03-02",
+    "gama": "Gama media alta",
+    "marca": "Samsung",
+    "modelo": "Galaxy A36 5G",
+    "ram_fisica_referencia": "8",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "Snapdragon 6 Gen 3",
+    "descripcion": "Un modelo equilibrado para productividad, redes sociales y entretenimiento.",
+    "url_foto_candidata": "https://mobileplanet.ua/uploads/product/2025-8-11/samsung-galaxy-a36-5g-12-256gb-awesome-b-351651.webp",
+    "antutu": {
+      "score": 550000,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/samsung-galaxy-a36/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "03-03",
+    "gama": "Gama media alta",
+    "marca": "Samsung",
+    "modelo": "Galaxy A37",
+    "ram_fisica_referencia": "",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "Pendiente de verificación",
+    "descripcion": "Una alternativa de la familia Galaxy A para quienes buscan subir de nivel.",
+    "url_foto_candidata": "https://innwa.com.mm/storage/product/2625/202604050505samsung-galaxy-a37.webp",
+    "antutu": {
+      "score": 1053896,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/es/samsung-galaxy-a37-5g-global-8gb-128gb-sm-a376b/antutu"
+    },
+    "nota_antutu": "Referencia 8/128 GB; catálogo indica 256 GB.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "03-04",
+    "gama": "Gama media alta",
+    "marca": "Samsung",
+    "modelo": "Galaxy A57 5G",
+    "ram_fisica_referencia": "",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "Pendiente de verificación",
+    "descripcion": "Una opción para quienes buscan un equipo más completo en la familia Galaxy A.",
+    "url_foto_candidata": "https://castore.uz/upload/iblock/5d6/dxgat7z3ltjprulrpvdy2ra781sjwcsw/smartfon-samsung-galaxy-a57-5g-sm-a576b-ds-128gb-dark-blue.jpg",
+    "antutu": {
+      "score": 1520118,
+      "version": "v12",
+      "sourceUrl": "https://www.kimovil.com/es/samsung-galaxy-a57-5g/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "03-05",
+    "gama": "Gama media alta",
+    "marca": "Honor",
+    "modelo": "200",
+    "ram_fisica_referencia": "12",
+    "almacenamiento_gb": "512",
+    "procesador_referencia": "Snapdragon 7 Gen 3",
+    "descripcion": "Un móvil para fotografía, entretenimiento y un uso diario más exigente.",
+    "url_foto_candidata": "https://www-file.honor.com/content/dam/honor/rs/product-list/smartphone/honor-200/honor-200-cyan-list.png",
+    "antutu": {
+      "score": 865000,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/honor-200/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "03-06",
+    "gama": "Gama media alta",
+    "marca": "Honor",
+    "modelo": "400",
+    "ram_fisica_referencia": "12",
+    "almacenamiento_gb": "512",
+    "procesador_referencia": "Snapdragon 7 Gen 3",
+    "descripcion": "Un teléfono orientado a la fotografía y la experiencia multimedia.",
+    "url_foto_candidata": "https://mobilochka.ae/image/cache/b2c8beaac5606e56e4662a4ed2cc33d4.png",
+    "antutu": {
+      "score": 845000,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/honor-400/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "03-08",
+    "gama": "Gama media alta",
+    "marca": "Xiaomi",
+    "modelo": "14T",
+    "ram_fisica_referencia": "12",
+    "almacenamiento_gb": "512",
+    "procesador_referencia": "MediaTek Dimensity 8300 Ultra",
+    "descripcion": "Un dispositivo versátil para disfrutar de contenido y tareas de mayor intensidad.",
+    "url_foto_candidata": "https://soliton.az/images/articles/2024/10/05/thumb20241005104034452.jpg",
+    "antutu": {
+      "score": 1526328,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/xiaomi-14t/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "03-09",
+    "gama": "Gama media alta",
+    "marca": "Motorola",
+    "modelo": "Edge 60 Pro",
+    "ram_fisica_referencia": "12",
+    "almacenamiento_gb": "512",
+    "procesador_referencia": "MediaTek Dimensity 8350 Extreme",
+    "descripcion": "Un equipo de diseño cuidado para fotografía, trabajo y entretenimiento.",
+    "url_foto_candidata": "https://i.ebayimg.com/00/s/MTUwMFgxNTAw/z/6DsAAOSw0HloDymV/%24_57.JPG?set_id=880000500F",
+    "antutu": {
+      "score": 1716897,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/es/motorola-edge-60-pro/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "03-10",
+    "gama": "Gama media alta",
+    "marca": "Xiaomi",
+    "modelo": "Redmi Note 14 Pro+ 5G",
+    "ram_fisica_referencia": "8",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "Snapdragon 7s Gen 3",
+    "descripcion": "Un móvil para quienes desean una experiencia más avanzada sin entrar en los precios más altos.",
+    "url_foto_candidata": "https://cdn.new-brz.net/app/public/models/REDMINOTE14PROPLUS5G-8256MBK/large/w/250325130012346155.webp",
+    "antutu": {
+      "score": 813816,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/xiaomi-redmi-note-14-pro-plus/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "04-01",
+    "gama": "Gama alta",
+    "marca": "Apple",
+    "modelo": "iPhone 17",
+    "ram_fisica_referencia": "8",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "Apple A19",
+    "descripcion": "Un iPhone pensado para disfrutar de aplicaciones, fotos y videos con fluidez.",
+    "url_foto_candidata": "https://image.vandenborre.be/WEB/images/products/superzoom/apple_iphone-17-256gb-white_7654359_1.jpg",
+    "antutu": {
+      "score": 2239708,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/es/apple-iphone-17/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "04-02",
+    "gama": "Gama alta",
+    "marca": "Apple",
+    "modelo": "iPhone 16",
+    "ram_fisica_referencia": "8",
+    "almacenamiento_gb": "128",
+    "procesador_referencia": "Apple A18",
+    "descripcion": "Un dispositivo versátil para fotografía, trabajo y entretenimiento dentro del ecosistema Apple.",
+    "url_foto_candidata": "https://res.cloudinary.com/telia-pim/image/upload/v1725969455/pood/apple/nutitelefonid/iphone-16/sinine/128-gb/myec3hxa/apple-iphone-16-nutitelefon-sinine-eest-tagant-koos.png",
+    "antutu": {
+      "score": 1943548,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/es/apple-iphone-16/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "04-03",
+    "gama": "Gama alta",
+    "marca": "Apple",
+    "modelo": "iPhone 16e",
+    "ram_fisica_referencia": "8",
+    "almacenamiento_gb": "128",
+    "procesador_referencia": "Apple A18",
+    "descripcion": "Una opción de acceso a la familia iPhone con rendimiento para el día a día.",
+    "url_foto_candidata": "https://images.ceptesok.com/cdn-cgi/image/width%3D600%2Cheight%3D600%2Cfit%3Dpad%2Cquality%3D100%2Cformat%3Dwebp/product-assets/sub-folder/57498edc-12c1-499b-b90f-a4013a41fd24.jpg",
+    "antutu": {
+      "score": 1400000,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/apple-iphone-16e/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "04-04",
+    "gama": "Gama alta",
+    "marca": "Apple",
+    "modelo": "iPhone 17e",
+    "ram_fisica_referencia": "",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "Pendiente de verificación",
+    "descripcion": "Una alternativa de la familia iPhone para quienes priorizan una experiencia sencilla.",
+    "url_foto_candidata": "https://www.phonelectrics.com/cdn/shop/files/iPhone17e-4.jpg?v=1774221201&width=1600",
+    "antutu": {
+      "score": 2239708,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/en/apple-iphone-17e/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "04-05",
+    "gama": "Gama alta",
+    "marca": "Apple",
+    "modelo": "iPhone 15 Plus",
+    "ram_fisica_referencia": "6",
+    "almacenamiento_gb": "128",
+    "procesador_referencia": "Apple A16 Bionic",
+    "descripcion": "Un iPhone con pantalla amplia para ver videos, leer y disfrutar de contenido.",
+    "url_foto_candidata": "https://store.gorecell.ca/cdn/shop/files/2dab363961a34c3fab310c198bba870d_1.jpg?v=1736796966&width=1500",
+    "antutu": {
+      "score": 1470000,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/apple-iphone-15-plus/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "04-06",
+    "gama": "Gama alta",
+    "marca": "Samsung",
+    "modelo": "Galaxy S25+",
+    "ram_fisica_referencia": "12",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "Snapdragon 8 Elite for Galaxy",
+    "descripcion": "Un teléfono de alto rendimiento para aplicaciones exigentes y creación de contenido.",
+    "url_foto_candidata": "https://www.chip.cz/sites/default/files/excel_import_zip/Samsung%20Galaxy%20S25%20Plus.jpg",
+    "antutu": {
+      "score": 3135223,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/es/samsung-galaxy-s25-plus/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "04-07",
+    "gama": "Gama alta",
+    "marca": "Samsung",
+    "modelo": "Galaxy S24 FE",
+    "ram_fisica_referencia": "8",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "Exynos 2400e",
+    "descripcion": "Una opción de la familia Galaxy S para quienes buscan potencia y una experiencia completa.",
+    "url_foto_candidata": "https://store.gorecell.ca/cdn/shop/files/b0a619ec95a545a196881141dd3a36fe_1.jpg?v=1734112590&width=1500",
+    "antutu": {
+      "score": 2468689,
+      "version": "v12",
+      "sourceUrl": "https://www.kimovil.com/es/samsung-galaxy-s24FE/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "04-08",
+    "gama": "Gama alta",
+    "marca": "Samsung",
+    "modelo": "Galaxy S23 FE",
+    "ram_fisica_referencia": "8",
+    "almacenamiento_gb": "128",
+    "procesador_referencia": "Exynos 2200 o Snapdragon 8 Gen 1 según región",
+    "descripcion": "Una alternativa de generación anterior para disfrutar de las prestaciones de la familia Galaxy S.",
+    "url_foto_candidata": "https://de2kqc9pq55cj.cloudfront.net/_img_productos/samsung-s23-fe-5g-8-256gb-cream-foto1.jpg",
+    "antutu": {
+      "score": 1188176,
+      "version": "v10",
+      "sourceUrl": "https://www.kimovil.com/es/samsung-galaxy-s23-FE/antutu"
+    },
+    "nota_antutu": "Referencia Exynos; confirmar variante regional antes de publicar.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "04-09",
+    "gama": "Gama alta",
+    "marca": "Xiaomi",
+    "modelo": "15T Pro",
+    "ram_fisica_referencia": "12",
+    "almacenamiento_gb": "512",
+    "procesador_referencia": "MediaTek Dimensity 9400+",
+    "descripcion": "Un dispositivo de alto rendimiento pensado para juegos, fotos y video.",
+    "url_foto_candidata": "https://files.tecnoblog.net/wp-content/uploads/2025/10/xiaomi-15t-pro-grey-cinza-700x700.png",
+    "antutu": {
+      "score": 2874270,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/es/xiaomi-15t-pro/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "04-10",
+    "gama": "Gama alta",
+    "marca": "Honor",
+    "modelo": "200 Pro",
+    "ram_fisica_referencia": "12",
+    "almacenamiento_gb": "512",
+    "procesador_referencia": "Snapdragon 8s Gen 3",
+    "descripcion": "Un modelo orientado a quienes disfrutan de la fotografía y buscan potencia.",
+    "url_foto_candidata": "https://ak-asset.jarir.com/akeneo-prod/asset/b/4/7/f/b47f315549a777c8f5aa4e628e62ab956b350d4e_638496.jpg",
+    "antutu": {
+      "score": 1782363,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/es/honor-200-pro/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "05-01",
+    "gama": "Gama premium",
+    "marca": "Samsung",
+    "modelo": "Galaxy S26 Ultra",
+    "ram_fisica_referencia": "",
+    "almacenamiento_gb": "512",
+    "procesador_referencia": "Pendiente de verificación",
+    "descripcion": "Un dispositivo insignia para quienes buscan una experiencia móvil avanzada.",
+    "url_foto_candidata": "https://kontakt.az/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/t/m/tm-dg-sbp-1105-sm-4069_1.png",
+    "antutu": {
+      "score": 4027702,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/es/samsung-galaxy-s26-ultra/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "05-02",
+    "gama": "Gama premium",
+    "marca": "Samsung",
+    "modelo": "Galaxy S25 Ultra",
+    "ram_fisica_referencia": "12",
+    "almacenamiento_gb": "512",
+    "procesador_referencia": "Snapdragon 8 Elite for Galaxy",
+    "descripcion": "Un teléfono insignia para fotografía, productividad y aplicaciones exigentes.",
+    "url_foto_candidata": "https://vividgold.co.ke/cdn/shop/files/Samsung_Galaxy_S25_Ultra_Titanium_Grey.png?v=1739632884",
+    "antutu": {
+      "score": 3135223,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/es/samsung-galaxy-s25-ultra/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "05-03",
+    "gama": "Gama premium",
+    "marca": "Samsung",
+    "modelo": "Galaxy S24 Ultra",
+    "ram_fisica_referencia": "12",
+    "almacenamiento_gb": "1024",
+    "procesador_referencia": "Snapdragon 8 Gen 3 for Galaxy",
+    "descripcion": "Un modelo prémium para quienes desean herramientas de productividad y creación de contenido.",
+    "url_foto_candidata": "https://onewaymobile.vn/upload/1Samsung/S24%20Ultra/3.png",
+    "antutu": {
+      "score": 2340353,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/es/samsung-galaxy-s24-ultra/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "05-04",
+    "gama": "Gama premium",
+    "marca": "Apple",
+    "modelo": "iPhone 17 Pro",
+    "ram_fisica_referencia": "12",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "Apple A19 Pro",
+    "descripcion": "Un iPhone avanzado para fotografía, video y tareas de alto rendimiento.",
+    "url_foto_candidata": "https://image.vandenborre.be/WEB/images/products/superzoom/apple_iphone-17-pro-256gb-blue_7654057_1.jpg",
+    "antutu": {
+      "score": 2606807,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/es/apple-iphone-17-pro/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "05-05",
+    "gama": "Gama premium",
+    "marca": "Apple",
+    "modelo": "iPhone 17 Pro Max",
+    "ram_fisica_referencia": "12",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "Apple A19 Pro",
+    "descripcion": "Un iPhone de gran formato para disfrutar de contenido y crear fotos y videos.",
+    "url_foto_candidata": "https://image.vandenborre.be/WEB/images/products/superzoom/apple_iphone-17-pmax-512gb-oran_7654170_1.jpg",
+    "antutu": {
+      "score": 2606807,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/es/apple-iphone-17-pro-max/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "05-06",
+    "gama": "Gama premium",
+    "marca": "Apple",
+    "modelo": "iPhone 16 Pro Max",
+    "ram_fisica_referencia": "8",
+    "almacenamiento_gb": "256",
+    "procesador_referencia": "Apple A18 Pro",
+    "descripcion": "Un iPhone prémium de gran pantalla para trabajo, entretenimiento y fotografía.",
+    "url_foto_candidata": "https://bbpcdn.pstatic.gr/bpimg44/2maNQ0/1SNW8Q_SX946Y946/1725956548/apple-iphone-16-pro-max-256gb.jpg",
+    "antutu": {
+      "score": 1806758,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/es/apple-iphone-16-pro-max/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "05-07",
+    "gama": "Gama premium",
+    "marca": "Honor",
+    "modelo": "Magic7 Pro",
+    "ram_fisica_referencia": "12",
+    "almacenamiento_gb": "512",
+    "procesador_referencia": "Snapdragon 8 Elite",
+    "descripcion": "Un dispositivo insignia con enfoque en fotografía y alto rendimiento.",
+    "url_foto_candidata": "https://cdn.idealo.com/folder/Product/206092/7/206092788/s1_produktbild_max/honor-magic7-pro-512gb-breeze-blue.jpg",
+    "antutu": {
+      "score": 2917864,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/es/honor-magic7-pro/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "05-08",
+    "gama": "Gama premium",
+    "marca": "Honor",
+    "modelo": "Magic6 Pro",
+    "ram_fisica_referencia": "12",
+    "almacenamiento_gb": "512",
+    "procesador_referencia": "Snapdragon 8 Gen 3",
+    "descripcion": "Un teléfono prémium de generación anterior pensado para fotografía y tareas exigentes.",
+    "url_foto_candidata": "https://bludiode.com/img/p/4/6/9/2/6/46926.jpg",
+    "antutu": {
+      "score": 2339849,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/es/honor-magic6-pro/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  },
+  {
+    "id": "05-09",
+    "gama": "Gama premium",
+    "marca": "Samsung",
+    "modelo": "Galaxy Z Flip7",
+    "ram_fisica_referencia": "12",
+    "almacenamiento_gb": "512",
+    "procesador_referencia": "Exynos 2500",
+    "descripcion": "Un teléfono plegable para quienes buscan un formato compacto y diferente.",
+    "url_foto_candidata": "https://swiftronics.ca/cdn/shop/files/Flip7Blue_da4f1d6a-23f4-4678-ac74-6f249007b463.jpg?v=1770748558&width=1946",
+    "antutu": {
+      "score": 2420087,
+      "version": "v11",
+      "sourceUrl": "https://www.kimovil.com/es/samsung-galaxy-z-flip7/antutu"
+    },
+    "nota_antutu": "Referencia del modelo; puede variar según variante y actualización.",
+    "estado": "borrador",
+    "publicar": false,
+    "disponibilidad": "sin confirmar"
+  }
+]

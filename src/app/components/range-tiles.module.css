@@ -1,0 +1,89 @@
+.tiles {
+  --ease: var(--motion-ease);
+  --spring: var(--motion-settle);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.tile {
+  position: relative;
+  height: 100%;
+  min-height: 138px;
+  padding: clamp(14px, 1.8vw, 24px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: transform var(--time-ui) var(--ease), border-color var(--time-ui);
+}
+
+.tile:is(:hover,:focus-visible) {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+.tile strong { line-height: 1.3; font-size: 1.07rem; font-weight: 600; letter-spacing: -.02em; }
+.tile small { margin-top: 3px; color: var(--muted-foreground); font-size: .86rem; }
+.arrow { color: var(--muted-foreground); position: absolute; top: 14px; right: 14px; }
+
+.icon {
+  display: grid;
+  place-items: center;
+  margin-bottom: 10px;
+  width: 24px;
+  height: 38px;
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--primary);
+}
+
+.icon svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  overflow: visible;
+}
+
+.icon svg * { transform-box: fill-box; transform-origin: center; }
+.cursorA, .cursorB { transition: transform .6s var(--spring); }
+.tile:is(:hover,:focus-visible) .cursorA { transform: translate(3px, 3px); }
+.tile:is(:hover,:focus-visible) .cursorB { transform: translate(-3px, -3px); }
+.sparkle { transition: transform .7s var(--spring); }
+.tile:is(:hover,:focus-visible) .sparkle { transform: rotate(90deg) scale(1.12); }
+.sparkleDot { opacity: .5; transition: transform .5s cubic-bezier(.3,1.8,.5,1), opacity .3s; }
+.tile:is(:hover,:focus-visible) .sparkleDot { transform: scale(1.6); opacity: 1; }
+.tile:is(:hover,:focus-visible) .bolt { animation: bolt .55s var(--spring); }
+.boltTrail { opacity: 0; stroke-dasharray: 4; stroke-dashoffset: 4; }
+.tile:is(:hover,:focus-visible) .boltTrail { animation: trail .6s var(--ease) .1s both; }
+.tile:is(:hover,:focus-visible) .shackle { animation: shackle .8s var(--spring); }
+.tile:is(:hover,:focus-visible) .keyhole { animation: keyhole .8s var(--ease); }
+
+@keyframes bolt {
+  0%, 100% { transform: none; }
+  30% { transform: translateY(-2px) scale(1.15) rotate(-6deg); }
+  60% { transform: translateY(1px) scale(.96); }
+}
+@keyframes trail {
+  0% { opacity: 0; stroke-dashoffset: 4; }
+  40% { opacity: 1; stroke-dashoffset: 0; }
+  100% { opacity: 0; stroke-dashoffset: -4; }
+}
+@keyframes shackle { 35% { transform: translateY(-3px); } }
+@keyframes keyhole { 50% { transform: scaleY(.4); } }
+
+@media (min-width: 721px) {
+  .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile, .tile * { animation: none !important; transition: none !important; transform: none !important; }
+}

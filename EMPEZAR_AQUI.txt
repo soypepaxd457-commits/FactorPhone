@@ -1,0 +1,8 @@
+FACTOR PHONE V4.0 — EMPEZAR AQUÍ
+1. Extrae el ZIP completo. Abre la carpeta que contiene AGENTS.md en Codex, o integra estos archivos cuidadosamente en la raíz del repositorio existente sin sobrescribir trabajo ni progreso real.
+2. Selecciona un modelo de código competente y razonamiento Alto para planificación.
+3. Adjunta FICHA_MAESTRA.txt o escribe: «Trabaja en esto. Lee FICHA_MAESTRA.txt y sigue sus instrucciones».
+4. Codex leerá la documentación y el prompt de la fase correspondiente. En cada cierre debe indicar estado, pruebas, pendientes, modelo siguiente y el comando exacto para aprobar y continuar.
+5. Revisa el resultado, cambia el modelo manualmente solo si corresponde y responde con el comando que indique. No necesitas enviar los 14 TXT uno por uno.
+6. Si ya hay un proyecto en marcha, conserva PROGRESS.md, TESTING.md y CHANGELOG.md reales; no los reemplaces por el estado inicial del kit. Integra las reglas nuevas y guarda una copia.
+Aviso: el kit no habilita notificaciones push ni cambia modelos automáticamente. La notificación es el informe en el chat de Codex.

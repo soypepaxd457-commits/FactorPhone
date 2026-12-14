@@ -1,0 +1,277 @@
+FACTOR PHONE — ESPECIFICACIÓN MAESTRA PARA CODEX
+Versión 3.1 (kit operativo) | Actualización: 10/12/2026 | Tienda virtual multimarca | Idioma: español | Moneda: DOP (RD$)
+
+01. OBJETIVO Y REGLAS DE TRABAJO
+================================
+Construir o actualizar una tienda virtual funcional de dispositivos móviles y accesorios para Factor Phone, orientada a ventas en República Dominicana. Integrar catálogo comercial, búsqueda por presupuesto y gamas, comparación de hardware, favoritos, carrito, checkout y administración.
+
+Inspiración visual: organización y presentación de productos de Apple Store, sin copiar su identidad, textos, imágenes ni interfaz exacta. Conservar la funcionalidad de una tienda multimarca. Priorizar compra, confianza, claridad, accesibilidad y velocidad sobre efectos visuales.
+
+Antes de modificar código, inspeccionar el repositorio, dependencias, esquema de datos, rutas y componentes existentes. Conservar lo que funciona. No sustituir tecnología ni borrar archivos o datos sin justificación. Si el proyecto está vacío, aplicar la arquitectura propuesta en la sección 19. Implementar por bloques verificables, reutilizar componentes y evitar dependencias innecesarias. No repetir análisis completos cuando solo cambia un componente. No publicar ni activar servicios de pago sin autorización y configuración válidas.
+
+02. IDENTIDAD VISUAL Y SISTEMA DE DISEÑO
+======================================
+La paleta oficial y el logotipo serán proporcionados posteriormente. NO decidir colores definitivos ni incorporar los colores de Apple como identidad de Factor Phone. Definir tokens CSS semánticos para fondo, superficie, texto, texto secundario, borde, acción principal, enfoque, éxito, advertencia y error. Usar valores provisionales neutros, accesibles y fáciles de reemplazar. Si falta el logotipo, utilizar el nombre FACTOR PHONE en texto.
+
+Diseño tecnológico, profesional, minimalista, con fotografías grandes, tipografía legible, espacios amplios y jerarquía clara. Proponer Inter o una fuente equivalente con alternativas del sistema. Bordes moderados, sombras discretas, iconografía coherente (por ejemplo Lucide si ya es compatible). Evitar neón excesivo, degradados generalizados, efectos 3D, tarjetas saturadas y animaciones pesadas. Respetar prefers-reduced-motion.
+
+Ancho de contenido de referencia: hasta 1440 px; márgenes fluidos. Usar una escala consistente de espaciado. Alinear precios y acciones entre tarjetas de una misma fila. Mantener legibilidad aun cuando cambien los textos o la moneda. El precio y la acción de compra deben destacar sin competir con el nombre y la imagen.
+
+03. ESTRUCTURA DE LA PÁGINA DE INICIO
+===================================
+Orden recomendado:
+- Encabezado y navegación por gamas.
+- Banner promocional de altura moderada, con un producto o campaña real, título breve, imagen y llamada a la acción. Administrable; no usar video pesado ni rotación automática por defecto.
+- Bloque «Encuentra tu teléfono ideal»: presupuesto, marcas y gama.
+- Explorar por marcas, con acceso al catálogo filtrado.
+- Secciones comerciales horizontales independientes: «Lo último», «Calidad y precio», «Los más vendidos», «Gama alta», «Ofertas» y «Accesorios», cuando haya productos y datos suficientes. Permitir configurar orden, títulos y visibilidad desde administración.
+- Información comercial: garantía, envío, formas de pago, recogida, devoluciones, asistencia, solo si están habilitados.
+- Pie de página con contacto, políticas, seguimiento de pedidos, redes y ubicación real cuando se proporcione.
+
+Organización inspirada en Apple: títulos grandes, imágenes protagonistas y carruseles horizontales de desplazamiento MANUAL. Mostrar aproximadamente tres tarjetas grandes en escritorio, con controles accesibles y posibilidad de desplazamiento táctil. No usar carruseles automáticos. En móvil puede mostrarse una tarjeta y parte de la siguiente si no perjudica la lectura. Añadir «Ver todos» cuando corresponda, enlazando al catálogo filtrado. No cargar todas las secciones de forma pesada ni duplicar innecesariamente productos.
+
+04. ENCABEZADO Y NAVEGACIÓN
+=========================
+Incluir nombre/logotipo, buscador por nombre, marca y modelo, acceso a comparador (contador), favoritos (contador), mi cuenta y carrito (contador). Mantener el encabezado compacto y accesible durante navegación; adaptar su comportamiento en pantallas pequeñas para no ocupar demasiado espacio.
+
+Navegación por gamas: Inicio | Todas las gamas | Gama de entrada | Gama media | Gama media-alta | Gama alta | Ofertas | Novedades | Accesorios. No separar gama prémium de gama alta inicialmente. La gama se clasifica mediante segmento y prestaciones, no únicamente precio. Permitir ajuste administrativo por modelo. Accesorios deben tener filtros pertinentes y no aparecer en comparación de smartphones.
+
+05. CATÁLOGO COMPLETO Y RESULTADOS
+=================================
+A diferencia de la página de inicio, usar cuadrícula comercial tradicional. Referencia: cuatro tarjetas por fila en escritorio, dos o tres en tablet, una o dos en móvil según legibilidad. Mostrar recuento de resultados, filtros aplicados, botón limpiar filtros, selector de orden y paginación o carga incremental accesible. Mantener filtros al navegar atrás; reflejarlos en URL cuando resulte útil. Búsqueda con tolerancia básica a mayúsculas, espacios y acentos. No crear duplicados por cada variante salvo que sea una decisión de catálogo explícita.
+
+Filtros combinables: texto, gama, una/varias/todas las marcas, presupuesto mínimo/máximo manual en RD$, condición (nuevo, usado, reacondicionado si existen), disponibilidad y capacidades cuando sean útiles. Orden por relevancia, menor/mayor precio, novedades y más vendidos con datos reales. Si no hay coincidencias, explicar qué filtros se aplicaron, ofrecer limpiarlos, alternativas identificadas como tales y opción de solicitar un modelo. No presentar teléfonos fuera de presupuesto como si cumplieran el filtro.
+
+06. TARJETAS DE PRODUCTOS — REQUISITO PRIORITARIO
+================================================
+Decisión del titular en la revisión de la Fase 03 (12/12/2026): la tarjeta de la cuadrícula muestra foto, nombre, procesador, RAM física y almacenamiento. La tarjeta completa abre el detalle. Descripción, condición, precio, disponibilidad, variantes, AnTuTu y acciones comerciales se ubican en el detalle. Esta decisión reemplaza los requisitos anteriores sobre datos y acciones visibles en la tarjeta, incluso si aparecen en los criterios resumidos. AnTuTu requiere puntuación, versión y fuente para la variante presentada. El catálogo muestra las cuatro gamas como secciones.
+
+Tarjeta vertical, fotografía amplia y proporcionada, no comprimida junto a los textos. No convertirla en una tabla de inventario. Orden visual:
+1. Fotografía del dispositivo, con icono de corazón y descuento real si aplica.
+2. Nombre del dispositivo claramente destacado (primer texto principal del producto).
+3. Gama y condición, de forma discreta.
+4. Biografía comercial de una o dos frases cortas, lenguaje cotidiano, sin jerga innecesaria.
+5. ÚNICOS datos de hardware visibles inicialmente: nombre del procesador, cantidad de RAM física y capacidad de almacenamiento. No mostrar tipo de RAM, tipo de almacenamiento, megapíxeles, batería, resolución ni otros detalles técnicos en la tarjeta inicial.
+6. Variantes de colores disponibles mediante muestras discretas, si existen. No fijar el color de la interfaz por este motivo.
+7. Precio actual RD$; precio anterior solo si hay una promoción real y documentada. Si depende de variante, indicar «Desde» y aclarar su configuración.
+8. Disponibilidad de la variante o indicación precisa del estado.
+9. Acción primaria «Comprar ahora» o «Agregar al carrito» según el contexto; ofrecer ambas rutas en la página de producto sin duplicar acciones de forma confusa.
+10. Acciones secundarias «Ver ficha técnica» y «Comparar».
+
+Ejemplo de contenido (solo estructura ilustrativa, no inventario oficial):
+Nombre: [Modelo del teléfono]
+Bio: Un teléfono pensado para disfrutar de tus aplicaciones, fotografías y actividades diarias con comodidad.
+Procesador: [Nombre verificado] | RAM: [GB] | Almacenamiento: [GB]
+Precio: [RD$ según variante] | Disponibilidad: [estado real]
+[Comprar ahora] [Ver ficha técnica] [Comparar] [Favorito]
+
+Mantener textos y acciones accesibles. La bio no debe prometer características no verificadas ni incluir información técnica adicional. No confundir RAM virtual con RAM física. Mantener tarjetas alineadas sin cortar información esencial. Si falta foto, usar un placeholder claramente identificado.
+
+07. PÁGINA DE PRODUCTO Y VARIANTES
+================================
+Presentación visual similar a una tienda prémium: galería de imágenes, nombre, descripción breve, procesador/RAM/almacenamiento, precio, condición, garantía, disponibilidad, opciones de color y almacenamiento/RAM según inventario. Mostrar imágenes reales para usados/reacondicionados cuando estén disponibles y descripción honesta del estado. Elegir variante antes de comprar si existen varias; actualizar precio, foto y stock coherentemente.
+
+Incluir «Agregar al carrito», «Comprar ahora», «Comparar», «Favorito» y compartir enlace. Mostrar costos de envío estimados si se puede calcular, información de garantía y devoluciones, y contacto comercial. Recomendar accesorios compatibles y alternativas sin ocultar el producto principal. No permitir compra de variantes agotadas; ofrecer aviso de disponibilidad o consulta cuando esté habilitado.
+
+08. FICHA TÉCNICA
+================
+Mostrar mediante botón «Ver ficha técnica» (panel expandible o diálogo accesible en catálogo; sección completa en detalle). Dejarla cerrada inicialmente. Incluir campos cuando existan datos verificables: procesador/SoC, CPU y GPU, RAM física y tipo LPDDR, almacenamiento y tecnología UFS/eMMC u otra, cámaras traseras/frontales, lentes, estabilización, grabación de video, pantalla, tamaño, resolución, tecnología y Hz, batería y carga, conectividad, sistema operativo, dimensiones, peso y protección IP. Asociar especificaciones a la variante cuando corresponda.
+
+Registrar fuente y fecha de verificación en administración. Preferir información oficial del fabricante o fuentes técnicas fiables. Si un campo no está confirmado, indicar «No disponible» o «No especificado». No inventar datos ni puntuar cámaras únicamente por megapíxeles. No depender de una API externa de especificaciones sin autorización, licencia y evaluación de costos.
+
+09. COMPARADOR DE HASTA TRES DISPOSITIVOS
+=======================================
+Permitir seleccionar uno, dos o tres smartphones/variantes desde catálogo, inicio, favoritos y página de producto. Evitar duplicados; bloquear la cuarta selección con mensaje claro y opción de quitar una existente. Mantener selección al cambiar de página. Mostrar barra inferior compacta SOLO cuando exista selección: miniatura, nombre, eliminar, contador 1/3, 2/3, 3/3 y botón «Comparar dispositivos» habilitado a partir de dos. No cubrir el carrito ni controles móviles. Permitir limpiar selección.
+
+En página de comparación mostrar columnas alineadas, imágenes, variantes, precios, disponibilidad, botones de compra y los campos de la ficha técnica. Permitir ocultar filas iguales y señalar datos no disponibles. En móvil permitir desplazamiento horizontal contenido dentro de la tabla, con encabezados comprensibles. Explicar diferencias en lenguaje simple (por ejemplo mayor capacidad de almacenamiento = más espacio). Las conclusiones de rendimiento, autonomía, cámara y calidad-precio deben sustentarse en datos comparables; no asignar puntuaciones inventadas ni declarar un ganador absoluto por un único número. No confundir mayor RAM o capacidad de batería con rendimiento/autonomía garantizados.
+
+10. BUSCADOR POR PRESUPUESTO Y RECOMENDACIONES
+===========================================
+Crear «Encuentra tu teléfono ideal». Aceptar cualquier presupuesto válido en pesos dominicanos, con máximo obligatorio para esta búsqueda y mínimo opcional. Permitir seleccionar todas, una o varias marcas, gama y disponibilidad. Mostrar resultados en tarjetas de venta; conservar controles de compra y comparación. Aplicar filtros conjuntamente. El precio evaluado debe corresponder a una variante elegible y disponible si se exige disponibilidad. Mostrar orden por precio y alternativas claramente separadas si no hay coincidencias.
+
+Inicialmente usar filtros y reglas transparentes, no una integración costosa de IA. Si se añade uso principal (gaming, fotografía, batería, trabajo o uso cotidiano), fundamentar sugerencias en características verificadas y documentar criterio. No inventar rankings. Posponer la función «¿Vale la pena cambiar tu teléfono?» hasta disponer de datos fiables de modelos externos y recursos.
+
+11. FAVORITOS Y CUENTA
+=====================
+Corazón en cada tarjeta; acceso en encabezado con contador y página «Mis favoritos». Guardar favoritos y selección del comparador localmente sin obligar al cliente a registrarse. Permitir eliminar, abrir, comparar y comprar desde favoritos. Con cuenta opcional, sincronizar favoritos entre dispositivos y permitir historial de pedidos. Si hay conflicto al iniciar sesión, aplicar una regla de fusión documentada. No incluir datos sensibles en almacenamiento local.
+
+Permitir compra como invitado. Si se implementa cuenta, ofrecer autenticación segura y recuperación de acceso. No obligar al registro para consultar precios, comparar o finalizar compra.
+
+12. CARRITO Y CHECKOUT
+=====================
+Carrito persistente con productos y variantes, cantidades, eliminar, subtotal, descuentos reales, envío, impuestos cuando correspondan y total. Validar precio, promociones y stock en servidor al añadir si procede y siempre antes de confirmar. No confiar en valores del navegador. Si un precio o stock cambió, explicar el cambio y solicitar confirmación antes de cobrar. Evitar sobreventa con transacciones/reservas de inventario adecuadas y expiración si aplica.
+
+Flujo: carrito > contacto y entrega > método de pago > revisión del total > confirmación. Reducir campos al mínimo necesario y permitir invitado. Mostrar pedido e instrucciones de pago/entrega, y seguimiento seguro sin exponer datos personales. Evitar pedidos duplicados mediante idempotencia. No mostrar un pedido como pagado sin confirmación verificable.
+
+13. PAGOS, ENVÍOS Y PEDIDOS
+=========================
+Métodos configurables desde administración, deshabilitados por defecto hasta estar realmente disponibles: tarjeta de débito/crédito mediante pasarela autorizada; transferencia bancaria con validación; efectivo contra entrega en zonas habilitadas; pago/recogida en tienda; financiamiento solo con proveedor autorizado. No simular éxito de un pago real ni almacenar números de tarjeta/CVV. Usar checkout alojado o tokenización del proveedor, verificar firma de webhooks e idempotencia y separar credenciales de prueba y producción. El propietario deberá contratar/configurar el proveedor correspondiente. Las transferencias deben quedar pendientes de verificación, no pagadas automáticamente.
+
+Configurar zonas, tarifas, entrega a domicilio y recogida según operación real. Calcular costo antes de confirmar. Definir estados coherentes de pedido y pago (pendiente, confirmado, preparando, enviado/listo para recoger, entregado, cancelado; pago pendiente, confirmado, fallido, reembolsado cuando proceda). Registrar historial de cambios, ajustar stock de forma consistente y permitir gestión administrativa. Mostrar políticas reales, garantía y condiciones de devolución antes de finalizar compra.
+
+14. FUNCIONES COMERCIALES Y CONTACTO
+==================================
+Ofertas reales con vigencia y precio anterior verificable. Categorías de destacados configurables, novedades por fecha, más vendidos por pedidos válidos, recomendados mediante criterio explícito. No mostrar escasez, relojes de urgencia, reseñas o ventas falsas. Combos y accesorios compatibles opcionales con ahorro real. Permitir compartir enlaces y contacto WhatsApp con mensaje prellenado de modelo/variante, sin incluir datos privados. Configurar número comercial real; ocultar botón si falta. Evitar que el botón flotante cubra acciones o comparador.
+
+Agregar solicitud de dispositivo faltante y opción de aviso de disponibilidad con consentimiento y controles de privacidad cuando exista canal configurado. No prometer entregas, garantía ni financiamiento sin información del propietario. Preguntas frecuentes y páginas de contacto, entrega y devoluciones administrables. Reseñas auténticas, cotización de usados y recuperación de carritos mediante mensajes son mejoras posteriores sujetas a capacidad y consentimiento.
+
+15. PANEL ADMINISTRATIVO
+=======================
+Área privada con autenticación, roles y autorización desde servidor. No confiar en ocultar rutas en frontend. Funciones mínimas: crear, editar, publicar/despublicar productos; administrar marcas y gamas; fotos y texto alternativo; biografías y ficha técnica con fuentes; variantes/SKU; precios y descuentos; stock; banners y secciones; pedidos y estado de pago; zonas/tarifas de entrega; métodos de pago; garantías, políticas y datos de contacto. Desactivar productos con pedidos históricos en lugar de eliminar registros necesarios. Registrar cambios sensibles y mostrar errores claros.
+
+Métricas iniciales: pedidos, ventas confirmadas y stock bajo según datos reales. Analítica avanzada (productos más comparados, presupuestos frecuentes, embudo y abandono) como etapa posterior, con minimización de datos, controles de consentimiento cuando apliquen y sin registrar datos personales innecesarios. No exigir integraciones de analítica para funcionar.
+
+16. MODELO DE DATOS ORIENTATIVO
+==============================
+Adaptar al esquema existente. Entidades mínimas: Brand, Product, ProductVariant, ProductImage, TechnicalSpecification, Category/Range, InventoryMovement, Promotion, Banner/Collection, Customer/User, Favorite, Order, OrderItem, Payment, Shipment/DeliveryZone, StoreSettings y AdminAuditLog. Opcional: AvailabilityRequest. Usar identificadores únicos, SKU único por variante, relaciones e índices adecuados, timestamps y validación. Guardar dinero en unidades menores enteras o decimal exacto, nunca float; moneda DOP. Guardar en OrderItem el precio, nombre y variante al momento de compra. No sobrescribir historial de pedidos cuando cambie el catálogo. Distinguir estado de pedido de estado de pago. Modelar stock y reserva para impedir valores negativos y sobreventa. Mantener migraciones versionadas y copias de seguridad.
+
+17. RESPONSIVE, ACCESIBILIDAD Y RENDIMIENTO
+==========================================
+Diseñar primero para móvil sin degradar escritorio. Imágenes optimizadas y dimensiones reservadas, carga diferida fuera de vista, formatos eficientes y variantes de tamaño; priorizar la imagen principal sin cargar todas las fotos de alta resolución inicialmente. Evitar saltos de diseño. Usar navegación por teclado, foco visible, etiquetas accesibles, texto alternativo, contraste WCAG AA como objetivo y diálogos con gestión de foco. Controles táctiles amplios. No depender únicamente del color para disponibilidad, selección o errores. Respetar reducción de movimiento. Evitar scroll horizontal accidental; permitirlo deliberadamente solo en carruseles y comparador.
+
+SEO: títulos, metadescripciones y URLs claras por producto, canonical, sitemap, robots apropiados, metadatos sociales y datos estructurados Product/Offer solo con precios, disponibilidad y datos reales. No indexar administración ni páginas privadas. Evitar duplicados por variantes/filtros según estrategia documentada. Estados de carga, error, vacío y recuperación en todas las pantallas relevantes. Medir rendimiento en móvil y escritorio; no afirmar resultados sin pruebas.
+
+18. SEGURIDAD Y PRIVACIDAD
+=========================
+HTTPS, validación de entradas en servidor, consultas parametrizadas/ORM, control de roles y sesiones seguras, cookies adecuadas, protección CSRF donde aplique, límites de solicitudes, protección contra XSS e inyección, sanitización de contenido y cargas de archivos, secretos únicamente en variables de entorno, no registrar credenciales ni datos bancarios. No exponer datos de otros clientes por identificadores de pedidos. Usar identificadores/credenciales de acceso seguros en seguimiento como invitado. Copias de seguridad y procedimiento de restauración. Mantener dependencias actualizadas y revisar vulnerabilidades. Minimizar datos personales; ofrecer políticas y consentimientos adecuados a las operaciones reales. No inventar cumplimiento legal ni afirmar certificaciones que no existan.
+
+19. ARQUITECTURA Y DESPLIEGUE
+============================
+Si no existe una arquitectura funcional, propuesta inicial: Next.js, TypeScript, Tailwind CSS, PostgreSQL y Prisma (o herramientas equivalentes si hay una razón documentada). Utilizar versiones estables compatibles, fijar dependencias y respetar el stack existente. Separar componentes UI, lógica comercial, validación, acceso a datos y adaptadores de pago/envío. No exponer secretos en bundles de cliente. Preferir aplicación unificada y simple antes que microservicios.
+
+Preparar despliegue en Railway mediante GitHub como propuesta; verificar requisitos vigentes del proveedor antes de producción. Documentar compilación, inicio, puerto, health check, variables de entorno, migraciones, base de datos, HTTPS, dominio y rollback. Usar almacenamiento persistente u object storage compatible para fotos; no confiar en el filesystem efímero. Preparar .env.example sin secretos y README con instrucciones locales y de producción. No subir credenciales ni desplegar automáticamente sin autorización. Separar entornos de desarrollo/pruebas/producción. El dueño debe conservar acceso y titularidad de dominio, repositorio e infraestructura. Los costos dependen del consumo y contratos; no fijar montos sin verificar.
+
+20. PLAN DE IMPLEMENTACIÓN
+=========================
+A. Revisar proyecto, definir componentes/tokens y corregir estructura visual; sin paleta definitiva.
+B. Catálogo, tarjetas, página de producto, ficha técnica, datos y variantes.
+C. Filtros combinables, navegación por gamas, presupuesto, favoritos y comparador.
+D. Carrito, checkout invitado, gestión de stock, pedidos, entrega y pagos configurables en modo seguro.
+E. Panel administrativo, contenido comercial, banners y configuración de servicios.
+F. Pruebas, accesibilidad, rendimiento, SEO, seguridad, documentación y preparación del despliegue. Implementar las secciones 24–29 como requisitos transversales desde el inicio, no como tareas opcionales de última hora.
+G. Mejoras posteriores solo si aportan valor: alertas automatizadas, reseñas auténticas, analítica avanzada, comparación con teléfono actual, financiación y otros proveedores cuando existan acuerdos.
+
+Al terminar cada bloque, ejecutar las pruebas pertinentes, corregir fallos y documentar cambios, archivos afectados, decisiones, limitaciones y siguiente paso. Evitar renders o revisiones repetidas sin motivo. No afirmar que algo funciona si no fue comprobado.
+
+21. CRITERIOS DE ACEPTACIÓN Y PRUEBAS
+===================================
+[ ] Inicio con secciones horizontales manuales y catálogo con cuadrícula adaptable.
+[ ] Tarjetas con foto grande, nombre, bio simple y solo procesador/RAM/almacenamiento como datos técnicos visibles; precio, stock y acciones claras.
+[ ] Ficha técnica desplegable completa y datos desconocidos identificados.
+[ ] Filtros por gamas, marcas múltiples, presupuesto exacto, condición y disponibilidad funcionan conjuntamente y muestran resultados correctos.
+[ ] Comparador acepta dos/tres variantes, bloquea la cuarta, permite eliminar, ocultar iguales y comprar; datos verificables.
+[ ] Favoritos funcionan sin cuenta y persisten al recargar; sincronización si se implementa cuenta.
+[ ] Selección de variantes actualiza precio y stock. Producto agotado no puede comprarse.
+[ ] Carrito y checkout invitado calculan total en servidor; prueban stock concurrente, cambios de precio y duplicación de pedidos.
+[ ] Pagos no configurados no aparecen; pagos de prueba claramente separados; no se confirma pago sin validación.
+[ ] Administración protege rutas y operaciones; pruebas de acceso no autorizado y persistencia de inventario.
+[ ] Navegación móvil y teclado; sin controles cubiertos ni desbordamientos accidentales.
+[ ] Pruebas de estados vacíos, errores, datos faltantes y carga; revisión de dependencias y secretos.
+[ ] Build, lint y pruebas aplicables exitosos o fallos pendientes documentados explícitamente.
+[ ] README de configuración/despliegue y migraciones; no publicar ni cobrar sin autorización.
+
+22. DATOS PENDIENTES DEL PROPIETARIO
+===================================
+Paleta y logotipo oficiales; inventario real y variantes; fotografías y derechos de uso; precios y descuentos; garantías y condiciones; contacto WhatsApp y dirección comercial; zonas y tarifas de envío; métodos de pago contratados; políticas de devolución/privacidad aprobadas; razón social, RNC, régimen fiscal y procedimiento de facturación autorizado; confirmación del asesor legal y contable; dominio, infraestructura y accesos autorizados. Hasta recibirlos, usar datos demo claramente identificados, sin mezclar con producción ni presentar ofertas, stock o servicios como reales.
+
+23. ENTREGA ESPERADA DE CODEX
+============================
+Proyecto funcional o cambios integrados al repositorio existente, componentes reutilizables, esquema y migraciones, datos de demostración separados, pruebas, README, .env.example y documentación de operación. Entregar resumen breve de lo implementado, pruebas ejecutadas y resultados, limitaciones, cambios de arquitectura, datos que faltan y pasos para despliegue. Si alguna función depende de credenciales o servicios, dejar integración deshabilitada/configurable y explicarla, no aparentar funcionalidad real.
+
+24. SEO PARA GOOGLE — REQUISITOS DE IMPLEMENTACIÓN
+=================================================
+Objetivo: facilitar descubrimiento, indexación y presentación de productos reales en Google, sin prometer posiciones ni resultados enriquecidos. Usar es-DO como idioma de la interfaz y DOP como moneda. Mantener un único dominio de producción HTTPS y configurar la URL pública mediante variable de entorno.
+
+- Páginas públicas renderizadas en servidor o prerenderizadas cuando convenga; el contenido esencial, los enlaces, el precio y la disponibilidad deben poder leerse sin depender de interacciones de JavaScript. Mantener enlaces HTML navegables entre inicio, marcas, gamas, categorías y productos. Cada producto tendrá una URL permanente y descriptiva, por ejemplo /celulares/apple/iphone-17-pro. Si se cambia una URL, aplicar redirección 301 cuando corresponda.
+- Generar title y meta description únicos, H1 descriptivo, jerarquía semántica de títulos, canonical absoluta, Open Graph y metadatos para compartir. Ejemplo de title: «iPhone 17 Pro 256 GB en RD | Factor Phone» únicamente si la variante existe. No repetir palabras clave artificialmente ni inventar sucursales, cobertura, precios o disponibilidad. Redactar descripciones originales y útiles.
+- Generar sitemap.xml dinámico de URLs canónicas públicas e indexables; lastmod solo cuando se produzcan cambios reales relevantes. Crear robots.txt con referencia al sitemap. No incluir checkout, cuenta, favoritos, búsquedas internas, administración, páginas de prueba o duplicados en sitemap. Aplicar noindex a páginas que no deben indexarse y permitir el rastreo cuando sea necesario para que Google lea esa directiva. Robots.txt no protege información privada: usar autenticación real. Proteger staging con autenticación y evitar su indexación.
+- Diseñar estrategia de navegación por facetas: indexar categorías útiles con contenido propio; evitar explosión de URLs por combinaciones de presupuesto, marcas, orden y filtros. Documentar tratamiento de parámetros, canonical y noindex según contenido; no canonicalizar indiscriminadamente categorías diferentes. Las variantes tendrán estrategia coherente con URL, contenido y datos estructurados. Usar 404/410 cuando proceda para contenido eliminado; mantener productos temporalmente agotados accesibles con disponibilidad correcta.
+- JSON-LD generado desde datos reales y coherente con contenido visible: Product, Offer, ProductGroup cuando corresponda a variantes, BreadcrumbList, Organization y LocalBusiness solo cuando los datos reales lo justifiquen. Incluir nombre, descripción, imagen, marca, SKU, GTIN/MPN si existen, precio, priceCurrency DOP, availability, itemCondition, URL y políticas de envío/devolución cuando sean aplicables. No inventar identificadores, reviews, aggregateRating ni ofertas. El precio estructurado debe coincidir con la variante y el precio total del producto que aparece en la página. Evitar datos demo en páginas indexables.
+- Preparar Google Search Console: verificación del dominio mediante DNS, envío de sitemap, inspección de URLs y seguimiento de cobertura y errores. Preparar Merchant Center mediante feed de catálogo con identificadores estables, enlaces, imágenes, moneda, precio, disponibilidad y condición coherentes; verificar elegibilidad de República Dominicana, programas disponibles y políticas del proveedor antes de activarlo. No asumir que Google Shopping o anuncios están habilitados localmente.
+- Preparar Google Business Profile si la tienda física cumple requisitos; mantener nombre, teléfono, dirección, horarios y enlace coherentes con los datos oficiales. Evitar direcciones ficticias y páginas locales masivas. La creación/verificación de cuentas y DNS requiere acceso autorizado del propietario.
+- Preparar integración opcional de GA4 con eventos view_item, add_to_cart, begin_checkout y purchase; registrar purchase una sola vez por transaction_id y distinguir pedidos de ventas pagadas según criterio documentado. No enviar nombres, correos, teléfonos, direcciones ni datos sensibles a analítica. Etiquetas publicitarias y analíticas no esenciales sujetas a configuración y consentimiento cuando corresponda. No activar rastreadores por defecto.
+- Core Web Vitals como objetivos en el percentil 75 de visitas reales: LCP <= 2.5 s, INP <= 200 ms, CLS <= 0.1. Medir con PageSpeed Insights y Search Console cuando haya datos de campo; usar Lighthouse en desarrollo sin confundir laboratorio con resultados reales. Optimizar imagen principal, fuentes, JS, caché, consultas y dimensiones reservadas.
+- Verificar sitemap, robots, estados HTTP, canonical, metadatos, enlaces y JSON-LD mediante pruebas automáticas y Rich Results Test. Documentar los pasos manuales de verificación en Google. No usar técnicas engañosas de SEO ni garantizar indexación o ranking.
+
+25. MARCO LEGAL DOMINICANO Y CONFIGURACIÓN COMERCIAL
+===================================================
+Diseñar para facilitar el cumplimiento de la Ley 358-05 de protección al consumidor, Ley 126-02 de comercio electrónico, documentos y firmas digitales, Ley 172-13 de protección de datos personales, Código Tributario Ley 11-92 y Ley 32-23 de facturación electrónica con su reglamentación vigente. Las instrucciones son requisitos de ingeniería y no sustituyen la revisión de un abogado y contador dominicanos. El propietario confirmará el régimen fiscal, las obligaciones específicas, la formalización, la representación legal y la autorización de operación. No afirmar cumplimiento legal automático.
+
+Identidad del proveedor: campos administrables para nombre comercial, razón social, RNC, domicilio comercial, teléfono, correo, horarios y canales de reclamación. No publicar identificadores ficticios. Verificar con el propietario Registro Mercantil, registro tributario, nombre comercial/marca ante ONAPI y permisos que correspondan a la actividad; no asumir que constituir una nueva empresa es necesario si ya existe una empresa formalizada. No pedir al desarrollador menor de edad que contrate servicios financieros o comerciales a su nombre; las cuentas y contratos de producción deben ser gestionados por el titular legal autorizado.
+
+Protección al consumidor: informar claramente condición (nuevo, usado, reacondicionado, imperfecto, si corresponde), precio con impuestos aplicables, disponibilidad, características reales, vigencia de promociones, garantía, restricciones, costos y plazos de entrega antes de la compra. Evitar cláusulas que renuncien a derechos legales, descuentos engañosos y cargos ocultos. En ventas indirectas, art. 62 de Ley 358-05: prever mecanismos para conservar evidencia de entrega, tramitar reclamaciones/cambios/devoluciones por canales equivalentes a la venta y cubrir costos de envío de reparaciones o reposiciones amparadas por garantía. Diseñar flujos que permitan los plazos legales de reflexión (mínimo tres días hábiles antes de entrega) y prueba (mínimo siete días hábiles antes de devolución o suspensión) según corresponda; el asesor legal debe concretar el cómputo y alcance aplicable al negocio. No interpretar estos plazos como una política universal de devolución incondicional ni aplicar límites arbitrarios. Revisar si los términos constituyen contrato de adhesión sujeto a registro ante Pro Consumidor y cualquier otro requisito aplicable antes de publicar.
+
+26. DOCUMENTOS LEGALES Y EVIDENCIA DE COMPRA
+===========================================
+Crear páginas independientes accesibles desde el pie de página y desde puntos relevantes del checkout:
+- Términos y condiciones de contratación y compra.
+- Política de privacidad y tratamiento de datos.
+- Política de cookies/tecnologías similares, según las integraciones utilizadas.
+- Garantías, cambios, devoluciones y reembolsos.
+- Envíos, cobertura, tarifas y recogida.
+- Métodos y condiciones de pago.
+- Reclamaciones y contacto del proveedor.
+- Identificación empresarial.
+Permitir edición administrativa con borradores, revisión, publicación, fecha de vigencia y versiones inmutables de textos publicados. No generar ni publicar políticas definitivas inventadas; preparar plantillas con campos pendientes para revisión profesional. No ocultar condiciones importantes únicamente en textos extensos.
+
+En checkout, mostrar resumen de productos, variantes, precio, impuestos aplicables, descuentos, envío, total, método de pago, condiciones y posibilidad de corregir datos antes de confirmar. Separar aceptación contractual de permisos opcionales de marketing y analítica. No usar casillas premarcadas para consentimientos opcionales. Registrar aceptación, versión de documentos, fecha y pedido asociado con evidencia mínima necesaria y acceso restringido. Enviar confirmación duradera de pedido y condiciones aplicables mediante canal configurado, sin confundirla con factura fiscal. Mantener historial de reclamaciones, devoluciones, reembolsos, garantía y recepción; permitir acceso seguro del cliente. Definir tiempos y conservación con el asesor y no bloquear derechos legales por decisiones de interfaz.
+
+27. FACTURACIÓN, ITBIS Y DGII
+============================
+Implementar configuración fiscal por empresa y producto aprobada por el contador. Usar DOP, cálculos decimales exactos, reglas de redondeo y desglose consistente. La tasa general de ITBIS es 18% para operaciones gravadas; no asumir que todas las operaciones, regímenes y productos se tratan igual. Mostrar precio al consumidor con impuestos aplicables incluidos y desglose cuando corresponda; evitar sumar dos veces el impuesto. Guardar snapshots de base imponible, impuesto, descuentos, envío y total por pedido. Generar reportes de ventas, impuestos, pagos, devoluciones y conciliación exportables con permisos.
+
+Preparar integración desacoplada para comprobantes fiscales electrónicos (e-CF) mediante solución compatible con DGII y configurada por el titular; evaluar Facturador Gratuito o proveedor autorizado según necesidades y elegibilidad. No inventar secuencias NCF/e-NCF, firmas, certificados, códigos QR ni comprobantes fiscales. Separar cotización, confirmación de pedido, recibo de pago y factura fiscal oficial. Registrar identificadores fiscales emitidos por el sistema autorizado, estados, respuestas y documentos correspondientes; contemplar correcciones/notas de crédito según la normativa y el proveedor. Usar entorno de prueba y no emitir documentos reales sin autorización. Si la integración falta, dejarla explícitamente pendiente; no lanzar ventas reales sin un procedimiento fiscal válido aprobado por el propietario y contador.
+
+Referencia temporal: la DGII publicó el 30/11/2026 que anunciaría nuevos plazos para determinados sectores en el primer trimestre de 2027. No asumir prórroga, exención ni fecha concreta para Factor Phone. Consultar los avisos vigentes y la clasificación del contribuyente en el momento de publicar, incluyendo Ley 32-23 y Reglamento 587-24. La normativa y los procedimientos pueden cambiar.
+
+28. PRIVACIDAD Y SEGURIDAD ADICIONAL
+====================================
+Inventariar datos recogidos y sus finalidades, proveedores, destinatarios, ubicación de almacenamiento, plazos de conservación y fundamento de tratamiento; validar obligaciones con asesor legal. Recoger solo datos necesarios para pedido, entrega, atención y obligaciones aplicables. No pedir cédula/RNC indiscriminadamente: exigir únicamente cuando el proceso fiscal, contractual o de pago lo requiera. Permitir solicitudes de acceso, rectificación, supresión y demás derechos aplicables; no eliminar documentación que deba conservarse legalmente. Diseñar procedimiento seguro de verificación de identidad y respuesta. Definir responsable y contacto de privacidad. Evaluar transferencias a proveedores externos y contratos de tratamiento según aplique.
+
+Separar cookies necesarias de analítica/publicidad; ofrecer aceptar, rechazar y modificar preferencias de las no esenciales de manera comprensible; bloquearlas hasta consentimiento cuando corresponda. Conservar registro mínimo de preferencias y no dificultar compra por rechazo de rastreo. No incorporar información personal a URLs públicas, logs, metadatos, datos estructurados ni herramientas de analítica. No guardar datos financieros sensibles en el sitio.
+
+Exigir MFA para administradores en producción; contraseñas con hash robusto mediante biblioteca de confianza (Argon2id o alternativa adecuada), sesiones seguras y revocables, mínimo privilegio, protección de endpoints y webhooks, cabeceras de seguridad adecuadas, límites de abuso y auditoría de cambios. Nunca almacenar contraseñas en texto plano ni credenciales en Git. Probar restauración de copias, revocación de sesiones y procedimiento de incidentes. Acceso a reportes y datos personales limitado a personal autorizado. Mantener entornos y datos demo aislados.
+
+29. PRUEBAS ADICIONALES Y BLOQUEO DE PRODUCCIÓN
+==============================================
+Agregar al checklist de sección 21:
+[ ] Productos públicos accesibles e indexables según estrategia; páginas privadas y staging protegidos; sitemap, canonical y robots coherentes.
+[ ] JSON-LD coincide con precio, moneda, stock y condición visibles, sin datos inventados; Rich Results Test y revisión de feed si aplica.
+[ ] Metadatos individuales, enlaces internos y previsualizaciones sociales comprobados; métricas de rendimiento medidas y documentadas.
+[ ] Costos e impuestos calculados en servidor sin duplicación; total antes de confirmar; cambios de precio y reembolsos coherentes.
+[ ] Versiones legales, aceptación contractual y consentimientos separados; rechazo de cookies no esenciales no impide compra; sin rastreo indebido.
+[ ] Flujos de reclamación, devolución, garantía, entrega y evidencia verificados con los escenarios aprobados por el propietario.
+[ ] Facturación fiscal real únicamente mediante procedimiento validado; no se fabrican comprobantes o secuencias.
+[ ] Acceso administrativo con MFA, roles, pruebas de acceso indebido y recuperación; ningún secreto en repositorio.
+[ ] Datos reales del proveedor, políticas aprobadas, régimen fiscal, mecanismos de entrega, inventario, pagos y operación verificados por titular autorizado.
+[ ] Aprobación explícita del propietario para publicar y habilitar compras reales.
+La plataforma puede permanecer en modo demo o catálogo sin compras mientras existan bloqueos. El desarrollador debe indicar qué está implementado, qué se probó, qué sigue pendiente y qué depende de proveedores. No presentar prototipo como tienda legalmente operativa ni habilitar transacciones reales antes de cumplir condiciones de publicación.
+
+30. FUENTES OFICIALES Y REFERENCIAS DE VERIFICACIÓN
+=================================================
+Consultadas el 10/12/2026; revisar vigencia antes del despliegue. Usar estas referencias para validar decisiones, no como sustituto de asesoría profesional.
+Google Search Central, SEO de comercio electrónico: https://developers.google.com/search/docs/specialty/ecommerce
+Google, datos estructurados de comercio electrónico: https://developers.google.com/search/docs/specialty/ecommerce/include-structured-data-relevant-to-ecommerce
+Google, estructura de navegación: https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure
+Search Console: https://search.google.com/search-console/
+Merchant Center: https://merchants.google.com/
+Rich Results Test: https://search.google.com/test/rich-results
+PageSpeed Insights: https://pagespeed.web.dev/
+Pro Consumidor, Ley 358-05 (especialmente art. 62): https://www.proconsumidor.gob.do/files/Ley_General_de_Proteccin_de_los_Derechos_del_Consumidor_o_Usuario_No__358-05.pdf
+Poder Judicial, normas y publicaciones (Leyes 126-02 y 172-13): https://observatorio.poderjudicial.gob.do/normas-y-publicaciones/
+Superintendencia de Bancos, Ley 172-13: https://www.sb.gob.do/regulacion/leyes/ley-no-172-13-proteccion-de-los-datos/
+DGII, marco legal de facturación electrónica: https://dgii.gov.do/cicloContribuyente/facturacion/comprobantesFiscalesElectronicosE-CF/Paginas/marcoLegal.aspx
+DGII, aviso informativo del 30/11/2026: https://dgii.gov.do/noticias/Paginas/Nuevos-plazos-Facturacion-Electronica-colmados-pymes-otros-sectores.aspx
+DGII: https://dgii.gov.do/
+Pro Consumidor: https://proconsumidor.gob.do/
+ONAPI: https://www.onapi.gov.do/
+Formalización empresarial: https://formalizate.gob.do/
+
+PRINCIPIO FINAL: Factor Phone debe informar, asesorar y vender sin saturar al cliente. La organización visual de Apple es referencia de claridad y presentación, no una copia. La identidad cromática definitiva queda pendiente. Priorizar una tienda real, rápida y confiable, con comparación y búsqueda como herramientas que facilitan la compra.
+
+31. ACLARACIONES OPERATIVAS DEL KIT
+==================================
+El catálogo de preparación tiene cinco carpetas de diez modelos; la navegación pública inicial tiene cuatro gamas: entrada, media, media-alta y alta. Mapear prémium a alta para el filtro público, conservando la etiqueta original como subsegmento interno. No eliminar registros ni duplicar productos. El dueño puede aprobar después una quinta categoría pública.
+Las imágenes de referencia son maquetas, no inventario, identidad definitiva ni evidencia de funcionalidades. La organización escrita y los criterios de aceptación prevalecen sobre los detalles de la imagen, incluidos sus colores y cifras.
+El catálogo de 50 modelos es un borrador: ninguna fotografía descargada; los precios son referencias, solo tres medias provisionales de dos anuncios. No importar como stock, precio autorizado, ficha verificada ni oferta pública. Separar entorno demo de producción y proteger la previsualización.
+PLAN.md define el orden operativo de fases y sustituye únicamente la secuencia resumida de la sección 20; conserva todos los requisitos funcionales. Las instrucciones legales y fuentes de la versión previa son referencias pendientes de revalidar por el titular y asesores antes de producción.

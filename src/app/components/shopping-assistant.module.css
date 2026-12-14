@@ -1,0 +1,184 @@
+.orbisDockTarget {
+  position:fixed; right:max(18px,env(safe-area-inset-right)); bottom:calc(20px + env(safe-area-inset-bottom));
+  width:68px;height:68px;visibility:hidden;pointer-events:none;
+}
+.orbisLauncher {
+  position:fixed;top:0;left:0;z-index:8; width:320px;height:320px;border-radius:50%;
+  transform-origin:0 0;
+  transform:translate3d(var(--assistant-x, calc(100vw - 52px)),var(--assistant-y, calc(100dvh - 54px)),0)
+    scale(var(--assistant-scale,.2125)) translate(-50%,-50%);
+  background:transparent;
+}
+.orbisLauncher:focus-visible {outline:5px solid var(--accent);outline-offset:6px}
+.orbisLauncher[data-orbis-home]:not([data-positioned]) {visibility:hidden}
+:global(html[data-welcome]) .orbisLauncher[data-orbis-home] {visibility:visible;z-index:101;pointer-events:none}
+:global(html[data-welcome="waiting"]) .orbisLauncher {
+  transform:translate(50vw,47dvh) scale(min(calc(84vw / 320px),calc(63dvh / 320px),1.4375)) translate(-50%,-50%);
+}
+:global(html[data-welcome="playing"]) .orbisLauncher {
+  animation:flight 5s linear var(--intro-offset,0ms) both;
+}
+@keyframes flight {
+  0%,15%,30%,50%,64%,80% {
+    animation-timing-function:var(--motion-ease);
+    transform:translate3d(50vw,47dvh,0) scale(var(--intro-scale,1)) translate(-50%,-50%);
+  }
+  8%,22% {
+    transform:translate3d(50vw,47.6dvh,0) scale(calc(var(--intro-scale,1) * .985)) translate(-50%,-50%);
+  }
+  72% {
+    transform:translate3d(50vw,45.6dvh,0) scale(calc(var(--intro-scale,1) * 1.025)) translate(-50%,-50%);
+  }
+  100% {
+    transform:translate3d(var(--assistant-x),var(--assistant-y),0) scale(var(--assistant-scale)) translate(-50%,-50%);
+  }
+}
+.face {position:relative;display:block;width:100%;height:100%;overflow:clip;pointer-events:none;filter:grayscale(1) contrast(1.08)}
+.orb {
+  position:absolute;width:158%;aspect-ratio:3/2;top:50%;left:50%;translate:-50% -50%;
+  transform:translate(var(--move-x,0px),var(--move-y,0px));
+}
+.orb img {object-fit:contain;}
+.eye {
+  --eye-base:#171717; --upper:0%; --lower:0%;
+  position:absolute;top:47.85%;width:8.5%;height:12%;transform:translate(-50%,-50%);
+}
+.eye[data-side="left"] {left:40.36%}
+.eye[data-side="right"] {left:60.42%;--eye-base:#151515}
+.eye::before {
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse,var(--eye-base) 37%,color-mix(in srgb,var(--eye-base) 92%,transparent) 52%,transparent 74%);
+}
+.lid,.gaze > span {
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;
+  background:white;box-shadow:0 0 .35em #ffffffae;
+}
+.lid {width:35%;height:4%;opacity:0}
+.gaze {position:absolute;inset:0;transform:translate(var(--look-x,0%),var(--look-y,0%))}
+.gaze > span {width:36%;aspect-ratio:1;clip-path:inset(var(--upper) 0 var(--lower) 0 round 45%)}
+.face[data-expression="happy"] .eye {--upper:14%;--lower:30%}
+.face[data-expression="curious"] .eye[data-side="right"] {--upper:30%;--lower:8%}
+.face[data-expression="confused"] .eye[data-side="left"] {--upper:44%;--lower:20%}
+.face[data-expression="focused"] .eye {--upper:25%;--lower:4%}
+.face[data-expression="thinking"] .eye {--upper:22%;--lower:13%}
+.face[data-expression="thinking"] .gaze {transform:translate(-16%,-13%)}
+.face[data-expression="surprise"] .gaze > span {scale:1.12}
+.face[data-expression="rest"] .eye {--upper:45%;--lower:45%}
+.face[data-expression="attention"] .gaze {
+  transform:translate(var(--orbis-guide-x,-10%),var(--orbis-guide-y,-14%));
+}
+:global(html[data-welcome="waiting"]) .orb {filter:brightness(.82)}
+:global(html[data-welcome="waiting"]) .gaze {opacity:0}
+:global(html[data-welcome="waiting"]) .lid {opacity:1}
+:global(html[data-welcome="playing"]) .orb {animation:light 5s var(--motion-ease) var(--intro-offset,0ms) both}
+:global(html[data-welcome="playing"]) .gaze {animation:recognize 5s var(--motion-ease) var(--intro-offset,0ms) both}
+:global(html[data-welcome="playing"]) .gaze > span {animation:lids 5s var(--motion-ease) var(--intro-offset,0ms) both}
+:global(html[data-welcome="playing"]) .eye[data-side="right"] .gaze > span {animation-name:lidsRight}
+:global(html[data-welcome="playing"]) .lid {animation:sleep-line 5s linear var(--intro-offset,0ms) both}
+@keyframes light {
+  0%,15% {filter:brightness(.82)} 48%,100% {filter:brightness(1)} 71% {filter:brightness(1.055)}
+}
+@keyframes sleep-line {0%,30% {opacity:1} 45%,100% {opacity:0}}
+@keyframes lids {
+  0%,31% {clip-path:inset(49% 0 49% 0)}
+  35%,43% {clip-path:inset(27% 0 28% 0 round 45%)}
+  45% {clip-path:inset(41% 0 40% 0 round 45%)}
+  50%,63%,100% {clip-path:inset(0 0 0 0 round 50%)}
+  72%,77% {clip-path:inset(14% 0 34% 0 round 45%)}
+}
+@keyframes lidsRight {
+  0%,35% {clip-path:inset(49% 0 49% 0)}
+  40%,44% {clip-path:inset(30% 0 27% 0 round 45%)}
+  46% {clip-path:inset(40% 0 41% 0 round 45%)}
+  50%,63%,100% {clip-path:inset(0 0 0 0 round 50%)}
+  72%,77% {clip-path:inset(14% 0 34% 0 round 45%)}
+}
+@keyframes recognize {
+  0%,49%,62% {transform:none}
+  53% {transform:translate(-13%,-4%)}
+  58% {transform:translate(14%,-4%)}
+  86% {transform:translate(19%,0)}
+  93% {transform:translate(16%,19%)}
+  100% {transform:none}
+}
+.orbisPanelDock {
+  position:fixed;z-index:11;right:18px;bottom:calc(98px + env(safe-area-inset-bottom));
+  display:grid;justify-items:end;pointer-events:none;
+}
+.orbisPanelDock > * {pointer-events:auto}
+.panel {
+  width:min(356px,calc(100vw - 36px));max-height:min(490px,calc(100dvh - 140px));overflow:auto;
+  border:1px solid var(--border);border-radius:20px;background:var(--surface);
+  color:var(--foreground);box-shadow:0 12px 36px var(--shadow-mid);padding:12px 16px;
+}
+.panel[hidden] {display:none}
+.panelHeader {display:flex;align-items:center;justify-content:space-between;gap:8px}
+.panelHeader h2 {font:600 1.2rem/1.2 var(--font-editorial)}
+.close {width:44px;height:44px;border-radius:50%;font-size:1.5rem}
+.close:hover {background:var(--subtle-surface)}
+.context {color:var(--muted-foreground);font-size:.86rem}
+.orbisReply {background:var(--background);border:1px solid var(--border);border-radius:12px;padding:10px;margin:8px 0}
+.orbisAction,.orbisSuggestions button,.orbisMore a,.orbisMore button {
+  border-radius:10px;color:var(--primary-hover);padding:8px;min-height:40px;display:inline-flex;align-items:center;
+}
+.orbisAction:hover,.orbisSuggestions button:hover,.orbisMore a:hover {background:var(--subtle-surface)}
+.orbisForm {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px}
+.orbisForm input {min-width:0;border:1px solid var(--control-border);padding:8px;border-radius:10px}
+.orbisForm .button {padding-inline:10px}
+.orbisForm button {padding-inline:10px}
+.orbisForm button:disabled {opacity:.6}
+.orbisSuggestions {display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.orbisMore {font-size:.86rem}
+.orbisMore summary {cursor:pointer;min-height:40px;align-content:center}
+.orbisHint {
+  max-width:min(260px,calc(100vw - 36px));text-align:left;border-radius:16px 16px 4px 16px;
+  padding:10px 14px;background:var(--surface);border:1px solid var(--border);box-shadow:0 5px 20px var(--shadow-soft);
+}
+:global(html[data-welcome]) .orbisPanelDock {visibility:hidden}
+:global(body:has(.comparison-tray)) .orbisDockTarget {bottom:calc(98px + env(safe-area-inset-bottom))}
+:global(body:has(.comparison-tray)) .orbisPanelDock {bottom:calc(174px + env(safe-area-inset-bottom));}
+@media(max-width:780px){
+  .orbisDockTarget {width:54px;height:54px;bottom:12px}
+  :global(body:has(.compare-page)) .orbisDockTarget {right:6px;width:44px;height:44px}
+  :global(body:has(.home)) .orbisDockTarget {right:max(12px,env(safe-area-inset-right));width:44px;height:44px}
+  .orbisPanelDock {bottom:72px}
+  :global(body:has(.comparison-tray)) .orbisDockTarget {bottom:132px}
+  :global(body:has(.comparison-tray)) .orbisPanelDock {bottom:194px}
+  :global(body:has(.comparison-tray)) .panel {max-height:calc(100dvh - 211px)}
+}
+:global(body:has(.comparison-tray[data-folded=true])) .orbisDockTarget {bottom:calc(76px + env(safe-area-inset-bottom))}
+:global(body:has(.comparison-tray[data-folded=true])) .orbisPanelDock {bottom:calc(150px + env(safe-area-inset-bottom))}
+@keyframes quiet-breath {from {filter:brightness(.82)} to {filter:brightness(.91)}}
+:global(html[data-orbis-motion=on][data-welcome="waiting"]) .orb {animation:quiet-breath 1.3s ease-in-out both}
+:global(html[data-orbis-motion=on]) .orbisLauncher {transition:transform .26s var(--motion-ease)}
+:global(html[data-orbis-motion=on]) .orbisLauncher[data-orbis-scroll] {transition:none}
+:global(html[data-orbis-motion=on]) :is(.gaze,.gaze > span) {transition:transform .23s var(--motion-ease),clip-path .19s var(--motion-ease)}
+:global(html[data-orbis-motion=on]) .panel:not([hidden]) {animation:panel-enter var(--time-reveal) var(--motion-ease)}
+:global(html[data-orbis-motion=on]:not([data-welcome])) .orbisLauncher[data-orbis-home]:not([data-orbis-compact]):not([data-orbis-guide]) .face {
+    animation:orbis-hover 5.6s ease-in-out infinite;
+  }
+:global(html[data-orbis-motion=on]:not([data-welcome])) .orbisLauncher .face[data-expression="neutral"] .gaze > span {
+    animation:blink 6.8s ease-in-out infinite;
+  }
+:global(html[data-orbis-motion=on]:not([data-welcome])) .orbisLauncher .face[data-expression="neutral"] .eye[data-side="right"] .gaze > span {
+    animation-delay:65ms;
+  }
+@keyframes orbis-hover {
+  0%,100% {transform:translateY(0) rotate(-.65deg)}
+  46% {transform:translateY(-11px) rotate(.7deg)}
+}
+@keyframes blink {0%,58%,64%,100% {scale:1 1}61% {scale:1 .13}}
+@keyframes panel-enter {from {opacity:0;transform:translateY(8px)}}
+
+@media (prefers-reduced-motion:reduce) {
+  :global(html[data-welcome="playing"]) .orbisLauncher {animation-name:flight-fade}
+  :global(html[data-orbis-motion=on]:not([data-welcome])) .orbisLauncher[data-orbis-home] .face {animation-name:quiet-orbit}
+  @keyframes quiet-orbit {50% {opacity:.94}}
+  @keyframes flight-fade {
+    0%,80% {opacity:1;transform:translate3d(50vw,47dvh,0) scale(var(--intro-scale,1)) translate(-50%,-50%)}
+    88% {opacity:0;transform:translate3d(50vw,47dvh,0) scale(var(--intro-scale,1)) translate(-50%,-50%)}
+    89% {opacity:0;transform:translate3d(var(--assistant-x),var(--assistant-y),0) scale(var(--assistant-scale)) translate(-50%,-50%)}
+    100% {opacity:1;transform:translate3d(var(--assistant-x),var(--assistant-y),0) scale(var(--assistant-scale)) translate(-50%,-50%)}
+  }
+}
+

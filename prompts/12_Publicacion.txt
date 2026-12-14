@@ -1,0 +1,14 @@
+FACTOR PHONE — FASE 12: VALIDACIÓN Y PUBLICACIÓN FINAL
+Esfuerzo sugerido: High. Usar un modelo de código competente disponible; no cambiar de modelo si no aporta valor.
+
+Lee AGENTS.md, docs/PLAN.md y docs/PROGRESS.md. Consulta docs/SPECIFICATION.txt y la documentación relevante. Comprueba que la fase anterior esté aprobada (para 00 no aplica; 13 requiere un cambio delimitado). Si hay bloqueos, documenta y detén únicamente lo afectado. Ejecuta exclusivamente esta fase.
+
+TAREAS
+Revisar checklist de lanzamiento con titular autorizado: datos comerciales reales, fotos autorizadas, inventario y precios, políticas aprobadas, legal/contable, impuestos y facturación, pagos, entregas, dominio, privacidad, seguridad, backups y soporte. Si falta algo, mantener demo o catálogo sin compra. Solo ejecutar despliegue y activaciones expresamente autorizados.
+
+CRITERIOS DE ACEPTACIÓN
+Checklist firmado/aprobado por responsable, pruebas finales y rollback listo. No declarar producción operativa sin evidencia real; listar pendientes y mantenimiento.
+
+CIERRE OBLIGATORIO
+Aplica docs/PROTOCOLO_GUIADO.md: registra estado y evidencias reales, actualiza docs/ULTIMO_INFORME.md y emite el informe de cierre en el chat con próxima fase, modelo/esfuerzo recomendado, acción del usuario y comando exacto de aprobación/continuación. Si una prueba obligatoria falta, no declares fase comprobada.
+Registra cambios, archivos, comandos y resultados reales, limitaciones y pasos para que yo pueda comprobarlo. Actualiza PROGRESS.md, CHANGELOG.md y TESTING.md; actualiza ARCHITECTURE.md si cambió una decisión. No hagas commit/push, despliegue, compra de servicios o transacciones reales sin autorización. Detente al terminar y solicita mi aprobación de esta fase. No ejecutes fases posteriores.

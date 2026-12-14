@@ -1,0 +1,14 @@
+FACTOR PHONE — FASE 10: AUDITORÍA INTEGRAL Y CORRECCIÓN DE FALLOS
+Esfuerzo sugerido: High/Extra High. Usar un modelo de código competente disponible; no cambiar de modelo si no aporta valor.
+
+Lee AGENTS.md, docs/PLAN.md y docs/PROGRESS.md. Consulta docs/SPECIFICATION.txt y la documentación relevante. Comprueba que la fase anterior esté aprobada (para 00 no aplica; 13 requiere un cambio delimitado). Si hay bloqueos, documenta y detén únicamente lo afectado. Ejecuta exclusivamente esta fase.
+
+TAREAS
+Revisar especificación y matriz de aceptación, ejecutar build/lint/typecheck/test y E2E existentes o añadir pruebas esenciales. Auditar seguridad, secretos, autorización, pagos, concurrencia, privacidad, accesibilidad, rendimiento y restauración en entorno aislado. Priorizar fallos por severidad y corregirlos sin reconstruir innecesariamente.
+
+CRITERIOS DE ACEPTACIÓN
+Informe con comandos y resultados, escenarios críticos aprobados o bloqueos; no marcar como listo si hay fallos críticos o pruebas no realizadas.
+
+CIERRE OBLIGATORIO
+Aplica docs/PROTOCOLO_GUIADO.md: registra estado y evidencias reales, actualiza docs/ULTIMO_INFORME.md y emite el informe de cierre en el chat con próxima fase, modelo/esfuerzo recomendado, acción del usuario y comando exacto de aprobación/continuación. Si una prueba obligatoria falta, no declares fase comprobada.
+Registra cambios, archivos, comandos y resultados reales, limitaciones y pasos para que yo pueda comprobarlo. Actualiza PROGRESS.md, CHANGELOG.md y TESTING.md; actualiza ARCHITECTURE.md si cambió una decisión. No hagas commit/push, despliegue, compra de servicios o transacciones reales sin autorización. Detente al terminar y solicita mi aprobación de esta fase. No ejecutes fases posteriores.

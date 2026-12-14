@@ -1,0 +1,66 @@
+/* Product photography keeps its original colors against neutral surfaces. */
+.home .hero {border-bottom:1px solid var(--border)}
+.home .home-actions {padding-block:14px 20px}
+.header-search {background:var(--surface);border-color:var(--brand-line)}
+.header-search:focus-within {border-color:var(--button-contrast);box-shadow:0 0 0 3px var(--accent-ring)}
+.catalog-card .catalog-image {background:var(--media-surface)}
+.catalog-card .product-copy {border-top:1px solid var(--border)}
+.catalog-card-view {background:var(--subtle-surface);color:var(--brand-deep)}
+.catalog-card-link:is(:hover,:focus-visible) .catalog-card-view {background:var(--accent);color:var(--text-on-brand)}
+button:is(:hover,[aria-pressed=true]) .favorite-icon {color:var(--favorite)}
+.device-window {box-shadow:0 16px 48px var(--shadow-mid)}
+.comparison-tray {box-shadow:0 -8px 24px var(--shadow-soft)}
+
+@keyframes store-reveal {
+  from {opacity:.42;translate:0 12px}
+  to {opacity:1;translate:none}
+}
+@keyframes store-popover {
+  from {opacity:0;transform:translateY(-7px) scale(.985)}
+  to {opacity:1;transform:none}
+}
+@keyframes store-tray {
+  from {opacity:0;transform:translateY(12px)}
+  to {opacity:1;transform:none}
+}
+
+@media (prefers-reduced-motion:no-preference) {
+  html:not([data-welcome],[data-welcome-since]) .home .orbis-welcome > :is(h1,a):not(:focus-visible) {
+    animation:store-reveal var(--time-scene) var(--motion-ease) backwards;
+  }
+  html:not([data-welcome],[data-welcome-since]) .home .orbis-welcome > a {animation-delay:65ms}
+  .home [data-store-entered]:not(:focus-within) > :is(.section-heading,h2,ul,form) {
+    animation:store-reveal var(--time-scene) var(--motion-ease) backwards;
+  }
+  .home [data-store-entered]:not(:focus-within) > :is(ul,form) {animation-delay:55ms}
+  main:not(.home,.route-loading) > :is(.catalog-results-bar,.filter-disclosure,.shop-state,.cart-box,.login-box):not(:focus-within) {
+    animation:store-reveal var(--time-reveal) var(--motion-ease) backwards;
+  }
+  .catalog-sort[open] > ul,.primary-nav details[open] > .nav-menu {
+    transform-origin:top right;
+    animation:store-popover var(--time-reveal) var(--motion-ease) backwards;
+  }
+  .comparison-tray {animation:store-tray var(--time-panel) var(--motion-ease) backwards}
+  .preview-content:not([data-direction]) > :is(.preview-photo,h2,p,dl,.selection-controls):not(:focus-within) {
+    animation:store-reveal var(--time-reveal) var(--motion-ease) backwards;
+  }
+  .preview-content > :is(h2,p) {animation-delay:45ms}
+  .preview-content > :is(dl,.selection-controls) {animation-delay:90ms}
+  :is(.button,.header-search > button,.system-metrics button,.brand-list a,.catalog-nav a) {
+    transition:translate var(--time-tap) var(--motion-ease),background-color var(--time-ui),border-color var(--time-ui),color var(--time-ui);
+  }
+  :is(.button,.header-search > button,.system-metrics button):not(:disabled):active {translate:0 1px}
+  .catalog-grid .catalog-card {
+    transition:translate var(--time-ui) var(--motion-ease),border-color var(--time-ui),box-shadow var(--time-ui);
+  }
+  .catalog-card .catalog-image img {transition:transform var(--time-panel) var(--motion-ease)}
+  .catalog-card-link:is(:hover,:focus-visible) img {transform:scale(1.06)}
+  @media (hover:hover) and (pointer:fine) {
+    .catalog-grid .catalog-card:hover {translate:0 -2px}
+    .brand-list a:hover {translate:0 -2px}
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .primary-nav summary::after,.catalog-sort summary,.comparison-tray,.catalog-card img {transition:none}
+}

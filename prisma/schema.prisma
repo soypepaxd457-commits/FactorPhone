@@ -1,0 +1,119 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+  moduleFormat = "esm"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum ProductRange {
+  ENTRY
+  MID
+  UPPER_MID
+  HIGH
+}
+
+enum ProductCondition {
+  NEW
+  USED
+  REFURBISHED
+}
+
+model Brand {
+  id       String    @id @default(uuid()) @db.Uuid
+  slug     String    @unique
+  name     String
+  products Product[]
+}
+
+model Product {
+  id             String           @id @default(uuid()) @db.Uuid
+  brandId        String           @db.Uuid
+  brand          Brand            @relation(fields: [brandId], references: [id], onDelete: Restrict)
+  slug           String
+  name           String
+  biography      String
+  range          ProductRange
+  sourceSegment  String?
+  demoSourceId   String?          @unique
+  isDemo         Boolean          @default(false)
+  published      Boolean          @default(false)
+  variants       ProductVariant[]
+  images         ProductImage[]
+  createdAt      DateTime         @default(now())
+  updatedAt      DateTime         @updatedAt
+
+  @@unique([id, isDemo])
+  @@unique([brandId, slug])
+  @@index([published, isDemo, range])
+}
+
+model ProductVariant {
+  id               String               @id @default(uuid()) @db.Uuid
+  productId        String               @db.Uuid
+  isDemo           Boolean              @default(false)
+  product          Product              @relation(fields: [productId, isDemo], references: [id, isDemo], onDelete: Restrict)
+  sku              String               @unique
+  color            String?
+  condition        ProductCondition?
+  priceMinor       Int?
+  stockOnHand      Int?
+  active           Boolean              @default(false)
+  specification    TechnicalSpecification?
+  movements        InventoryMovement[]
+  promotion        VariantPromotion?
+
+  @@unique([id, isDemo])
+  @@index([productId, isDemo, active, priceMinor])
+}
+
+model VariantPromotion {
+  variantId          String         @id @db.Uuid
+  isDemo             Boolean        @default(false)
+  variant            ProductVariant @relation(fields: [variantId, isDemo], references: [id, isDemo], onDelete: Restrict)
+  offerPriceMinor    Int
+  previousPriceMinor Int
+  evidence           String
+  startsAt           DateTime
+  endsAt             DateTime
+  verifiedAt         DateTime
+
+  @@unique([variantId, isDemo])
+}
+
+model TechnicalSpecification {
+  variantId     String         @id @db.Uuid
+  variant       ProductVariant @relation(fields: [variantId], references: [id], onDelete: Restrict)
+  processor     String?
+  physicalRamGb Int?
+  storageGb     Int?
+  sourceUrl     String?
+  verifiedAt    DateTime?
+  details       Json?
+}
+
+model ProductImage {
+  id         String  @id @default(uuid()) @db.Uuid
+  productId  String  @db.Uuid
+  product    Product @relation(fields: [productId], references: [id], onDelete: Restrict)
+  objectKey  String
+  alt        String
+  position   Int
+
+  @@unique([productId, position])
+}
+
+model InventoryMovement {
+  id          String         @id @default(uuid()) @db.Uuid
+  variantId   String         @db.Uuid
+  isDemo      Boolean        @default(false)
+  variant     ProductVariant @relation(fields: [variantId, isDemo], references: [id, isDemo], onDelete: Restrict)
+  delta       Int
+  stockAfter  Int
+  reason      String
+  createdAt   DateTime       @default(now())
+
+  @@index([variantId, createdAt])
+}

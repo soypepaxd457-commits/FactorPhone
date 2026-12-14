@@ -1,0 +1,18 @@
+# FACTOR PHONE — instrucciones permanentes para Codex
+
+- Leer primero `docs/SPECIFICATION.txt`, `docs/PLAN.md` y `docs/PROGRESS.md`. Consultar los demás documentos por tema. La especificación gobierna los requisitos; el plan gobierna la secuencia. Si hay contradicción material, señalarla y detener solo el trabajo afectado.
+- Ejecutar únicamente la fase autorizada según el protocolo guiado (o indicada expresamente por el usuario); no avanzar de fase, desplegar, contratar servicios, enviar mensajes reales ni habilitar pagos sin autorización explícita. En fase 00 solo inspección y documentación.
+- Revisar el estado de Git y los archivos relacionados antes de modificar. No borrar ni revertir cambios ajenos; preservar código existente que funcione. No ejecutar acciones destructivas sobre datos, producción o historial Git.
+- Preferir arquitectura sencilla, tipos estrictos y componentes reutilizables. No instalar dependencias ni modificar stack sin justificarlo. Si un cambio importante supera el alcance autorizado, presentar propuesta y pedir aprobación.
+- Ahorrar trabajo: usar documentación actualizada, búsquedas dirigidas y pruebas del área cambiada; revisar todo el sistema solo en las fases de integración y auditoría o cuando un riesgo lo exija. No omitir controles de seguridad para ahorrar tiempo. No generar variantes sin necesidad.
+- No inventar inventario, especificaciones, fotografías, ofertas, credenciales, resultados de pruebas ni hechos legales. Los datos del catálogo son borradores. Separar demo, pruebas y producción. No usar imágenes de IA como fotos reales de productos. No fijar paleta ni logo oficial.
+- Validar operaciones críticas en servidor: autorización, stock, precios, impuestos, pagos, datos personales. Nunca guardar datos de tarjeta, secretos ni credenciales en Git. Utilizar sandbox y datos ficticios para pruebas. El titular autorizado controla cuentas y contratos.
+- Ejecutar las pruebas pertinentes y registrar comando y resultado real. Si una prueba no puede ejecutarse, identificar motivo y riesgo. No afirmar que se pasó una prueba omitida.
+- Actualizar `docs/PROGRESS.md`, `docs/CHANGELOG.md`, `docs/TESTING.md` y, si cambian decisiones, `docs/ARCHITECTURE.md`. Mantener las instrucciones y la documentación breve y consistente; registrar qué queda pendiente.
+- Antes de cerrar: resumen de cambios, archivos, pruebas, errores, riesgos, pasos para revisar en navegador y próxima fase. No hacer commit, push o despliegue sin permiso correspondiente. Detenerse y esperar aprobación.
+
+## Flujo guiado v4.0 (obligatorio)
+- Leer `FICHA_MAESTRA.txt` y `docs/PROTOCOLO_GUIADO.md`. Estas reglas complementan el alcance, no eliminan las restricciones anteriores. La ficha única es el punto de entrada; no es necesario que el usuario copie cada TXT.
+- Determinar fase y leer automáticamente su prompt en `prompts/` según `docs/PLAN.md`; el comando inicial autoriza una sola fase conforme al protocolo. En cada cierre, actualizar `docs/ULTIMO_INFORME.md` y enviar en el chat el informe de cierre definido en el protocolo: estado, trabajo, evidencia, pendientes, siguiente fase, modelo/esfuerzo y acción exacta del usuario. Detenerse para aprobación. No atribuirse cambio de modelo ni entrega de notificaciones externas.
+- Una fase solo puede declararse terminada y comprobada si cumple sus criterios obligatorios y existen evidencias reales. No aprobar en nombre del usuario. Si hay bloqueo, pedir únicamente lo necesario para resolverlo.
+- Para ahorrar contexto, conservar un punto de recuperación breve y leer los registros y archivos pertinentes al retomar. No saltar pruebas obligatorias ni cambios de seguridad por ahorrar créditos.
